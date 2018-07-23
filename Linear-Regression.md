@@ -29,3 +29,7 @@ MEA- Mean Absolute Error, is the mean of the abs err.
 MSE- Mean Squared Error, mean of the squared errors
 RMSE- sq.rt. of the MSE
 
+### The Bias-Variance Trade off
+In order to min the expected error, we need to select a statistical learning method that simultaneously achieves low variance and low bias.  
+* variance- refers to the error that is introduced by approximating a real-life problem, by a much simpler model.  For example, linear regression assumed that there is a linear relationship between Y and X<sub>1</sub>, X<sub>2</sub>,...X<sub>n</sub>.  It is unlikely any real-life problem truly has such a simple linear relationship. 
+* As a general rule, as we use more flexible methods,the variance will increase and the bias decrease. The relative rate of change of these two quantities determines whether thhe test MSE increases or decreases.  As we increase the flexibility of a class of methods, the bias tends to mutually decrease faster than the variance increases.  Consequently, the expected test MSE declines.  Howeve at some point increasing flexibility has little impact on the bias but starts to significantly increase the variance.  When this happens the MSE increases. 
