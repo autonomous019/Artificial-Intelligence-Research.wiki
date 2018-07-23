@@ -63,11 +63,11 @@ Questions in relation to Multiple Linear Regression
 1. Is there a relationship b/w the response and the predictors? 
     In simple linear regression B<sub>i</sub>=0 gives a true relationship b/w r + p; in multiple Linear Regression w/ p predictors ask if all regression coefficients are 0. 
     Test the null hypothesis H<sub>0</sub>: &beta;<sub>1</sub>=&beta;<sub>2</sub>=...=&beta;<sub>p</sub>=0
-using the F-statistic, when not a relationship b/w r+p value should be close to 1, else greater than 1 a large F-statistic suggesta at least one coefficient ie. &beta; is related to the predictor (sales)
+using the F-statistic, when not a relationship b/w r+p value should be close to 1, else greater than 1 a large F-statistic suggests at least one coefficient ie. &beta; is related to the predictor (sales)
     works well for small n of coefficients
 
 2. Deciding on Important Variables
-    after determining the F-statistic and p-value, we interogate the p-values more.  It is often the casee that the r is only related to a small subset of p-values (predicgtors)
+    after determining the F-statistic and p-value, we interogate the p-values more.  It is often the casee that the r is only related to a small subset of p-values (predictors)
     variable selection- the task of determining which predictors are associated with the response in order to fit only those predictors to a single model. 
     Measures of Fit in Variable selection
     use methods Mallow's C<sub>p</sub>; Akaike information criterion (AIC); Bayesian Information Criterion (BIC); adjusted R<sup>2</sup> these are used for small p numbers
@@ -82,11 +82,11 @@ using the F-statistic, when not a relationship b/w r+p value should be close to 
 4.  Predictions
     3 Kinds of uncertainty associated with prediction
     a. coefficient estimates are the least square plane which is only an estimate for the true population regression plane.  The innacuracy in the coefficient estimates is related to the reducible error.  We can compute a confidence interval in order to determine how close Y will be to f(X)
-    b. in practice assuming a linear model for f(x) isalmost always an approximation of reality, model bias-when we use a linear model,we are in fact estimating the best linear approximation to the true surface, ignoring the real topo for linear approx
-    c. evenif welnewf(x) the response value cannot bepreidictedperfecctly because of the randomerror (&epsilon;), the irreducible error. 
+    b. in practice assuming a linear model for f(x) is almost always an approximation of reality, model bias-when we use a linear model,we are in fact estimating the best linear approximation to the true surface, ignoring the real topo for linear approx
+    c. even if wel new f(x) the response value cannot be predicted perfectly because of the random error (&epsilon;), the irreducible error. 
     how will Y vary from Y- this is prediction intervals which are wider then confidence intervals, because they include the reducible error [f(x) estimate]and the uncertainty how each individual point will differ from the population regression plane (the irreducible error). 
     confidence interval is used to quantify the average of all points of Y. 
-    Dummy variable are used to replace textr with num in qualitative data (i.e. male,female to 0,1) use only with binary choices or in other words don't use linear regression for categories. 
+    Dummy variable are used to replace text with num in qualitative data (i.e. male,female to 0,1) use only with binary choices or in other words don't use linear regression for categories. 
     
 Additive and Linear
     Two of the most important assumptions state that the relationship between p+r are additive and linear. 
@@ -96,6 +96,25 @@ Additive and Linear
 
 ### Potential Problems of Linear Regression
 
+    1. Non-linearity of the r-p relationships
+        if the true relationship is far from linear, then virtually all of the conclusions that we draw from the fit are questionable, thus the prediction accuracy can be reduced.
+        Residual plots are a tool to detect non-linearity if the residual plots indicate th a there are non-linear associations in the data, then a simple approach is to use a non-linear transformation of the predictors; logX, sq. rt of X and X<sup>2</sup> in the regression model.
 
+    2. Correlation of Error Terms
+        important assumption in linear regression is that error terms &epsilon;<sub>1</sub>,&epsilon;<sub>2</sub>...,&epsilon;<sub>n</sub> are uncorrelated.  If there is correlation then the estimated standard error with underestimate the true standard error.  Often occurs in time series data which is detectable through tracking (sim values for i) in adjacent residuals. 
+
+   3. Non-Constant Variance of Error Terms
+       Another important assumption of the linear regression model is that the error terms have a constant variance, The standard errors, confidence intervals, and hypothesis tests associated with the linear model rely upon this assumption.
+       But often they are non-constant
+       Use heteroscedasticity to identify a funnel shape in the residual plot, the magnitude of the residuals increase with the fitted values. Fix: transform the response Y using a concave function logY or sq.rt of Y which reduces heteroscedasticity. 
+
+    4.Outliers
+        An outlier is a point forwhich y, is far from the val predicted by the model residual plots identify outliers we can plot the studentized residuals- computed by dividing each residual e, by it's estimated standard error.  Possible outliers have a value of >3, if outliers is data recording error, remove it.
+
+    5.  High Leverage Points
+        observations with high leverage have an unusual value for predictor x.  They have high impact on the estimated regression line.  Leverage statistics is used to compute an observations leverage.   
+
+    6. Collinearity- 2 or more predictor vars are closely related to each other.  The presence of collinearity can pose problems in the regression context, sinceit can be difficult to seperate out the individual effects of collinear variables on the response.  Collinearity reduces the accuracy of the estimates of the regression coefficients it causesthe standard error for &beta;&#x302; to increase.  The hypothesis test- the probability of correctly detectinga non-zero coefficient- is reduced.
+    Detection: look at correlation matrix of the predictors- a large value means collinearity for multicollinearity assess the variance inflation factor (VIF). As a rule a VIF val > 5 = bad. 
 
 
