@@ -12,8 +12,7 @@ This wiki is being developed and maintained as a repository of my notes and rese
     VII. Support Vector Machines (Classification)
     VIII. Deep Learning
     IX. Deep Reinforcement Learning
-    X. Misc: Genetic Algorithms, OpenAI, Robot Operating System (ROS), 
-NeuroControl for Biological Robots
+    X. Misc: Genetic Algorithms, OpenAI, ROS, NeuroControl for Biological Robots
 
 
 ### A Timeline of Artificial Intelligence Development 
