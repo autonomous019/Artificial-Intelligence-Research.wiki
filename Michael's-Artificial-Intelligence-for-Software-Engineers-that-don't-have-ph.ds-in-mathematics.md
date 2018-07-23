@@ -2,7 +2,8 @@
 
 This wiki is being developed and maintained as a repository of my notes and research on artificial intelligence.  Here you will find many pages and articles on this subject intended for the software engineer with a basic education level of associates of science in computer programming or software engineering. 
 
-> Machine Learning Definition: A computer program is said to learn from experience E with respect to some class of Tasks T and performance measure P if its performance at Tasks T, as measured by P, improves with experience E.  --Tom Mitchell  
+**Machine Learning Definition:**
+>A computer program is said to learn from experience E with respect to some class of Tasks T and performance measure P if its performance at Tasks T, as measured by P, improves with experience E.  --Tom Mitchell  
 
 ### Table of Contents
     I. Linear Regression
