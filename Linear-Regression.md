@@ -49,6 +49,15 @@ y&#x302; = &beta;<sub>0</sub> + &beta;<sub>1</sub>X  where y&#x302; (predicted y
 residual- e<sub>i</sub> = Y<sub>i</sub> - Y<sub>i</sub> in iterator i
 this is the difference between the i observed response value and the i predicted response value in the iteration i
 
+the least squares approach chooses &beta;<sub>0</sub> + &beta;<sub>1</sub> to min. RSS
+
+Bias-Unbiased 
+    if we use the mean (avg) of the sample &#956;&#x302; to estimate &#956; this estimate is unbiased, in the sense that on average,we expect &#956;&#x302; = &#956;,meaning on one set of observations y<sub>1</sub>,...y<sub>n</sub>  &#956;&#x302; might overestimate, with another set of observations it might underestimate, but with an average of a large volue of observations it is more accurate. 
+
+The quality of a linear regression model fit is made using: 
+    a. RSE -residual standard error (smaller the RSE val the better)
+    b. R<sup>2</sup> static- takes the form of a proportion val 0-1 is independent of the scale of Y, used more in multiple linear regression. 
+
 
 
 
