@@ -7,10 +7,12 @@ This wiki is being developed and maintained as a repository of my notes and rese
     II. Logistic Regression (Classification)
     III. K-Nearest Neighbor Clustering (Classification)
     IV. Decision Trees
-    V. Naive Bayes (Document Classification)
-    VI. Support Vector Machines (Classification)
-    VII. Deep Learning
-    VIII. Deep Reinforcement Learning
+    V. Ensemble Methods
+    VI. Naive Bayes (Document Classification)
+    VII. Support Vector Machines (Classification)
+    VIII. Deep Learning
+    IX. Deep Reinforcement Learning
+    X. Misc: Genetic Algorithms, OpenAI, Robot Operating System (ROS)
 
 
 ### A Timeline of Artificial Intelligence Development 
