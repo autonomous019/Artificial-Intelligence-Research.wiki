@@ -1,7 +1,6 @@
 
 
-Definition of Statistical Learning
-    
+Definition of Statistical Learning  
 * a set of approaches for estimating f, f is estimated for prediction and inference
 * how to estimate f: parametric (paramaterization) vs. non-parametric (featureless)
 
