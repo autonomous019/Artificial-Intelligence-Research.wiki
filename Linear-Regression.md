@@ -58,6 +58,44 @@ The quality of a linear regression model fit is made using:
     a. RSE -residual standard error (smaller the RSE val the better)
     b. R<sup>2</sup> static- takes the form of a proportion val 0-1 is independent of the scale of Y, used more in multiple linear regression. 
 
+Questions in relation to Multiple Linear Regression
+
+1. Is there a relationship b/w the response and the predictors? 
+    In simple linear regression B<sub>i</sub>=0 gives a true relationship b/w r + p; in multiple Linear Regression w/ p predictors ask if all regression coefficients are 0. 
+    Test the null hypothesis H<sub>0</sub>: &beta;<sub>1</sub>=&beta;<sub>2</sub>=...=&beta;<sub>p</sub>=0
+using the F-statistic, when not a relationship b/w r+p value should be close to 1, else greater than 1 a large F-statistic suggesta at least one coefficient ie. &beta; is related to the predictor (sales)
+    works well for small n of coefficients
+
+2. Deciding on Important Variables
+    after determining the F-statistic and p-value, we interogate the p-values more.  It is often the casee that the r is only related to a small subset of p-values (predicgtors)
+    variable selection- the task of determining which predictors are associated with the response in order to fit only those predictors to a single model. 
+    Measures of Fit in Variable selection
+    use methods Mallow's C<sub>p</sub>; Akaike information criterion (AIC); Bayesian Information Criterion (BIC); adjusted R<sup>2</sup> these are used for small p numbers
+    for large p totals we need an automated and efficient approach to shoose a smaller set of models to consider: 
+    Forward Selection- begin with null model (intercept but no ps); then add p simmple linear regression and add to null lmodel the variable with lowest RSS.  We then add the var with lowest RSS for new model, repeat till termination condition. 
+    Backward selection- begin with all vars in model then remove based on var with largest p-value if p>n don't use. 
+    Mixed selection- start with no vars in model like Forward, if at any point the p-value for one of the vars in the model rises above a threshold, it is removed.  Continue till the model has good low p-value and all variables outside the model would have a large p-value if added to the model. 
+
+3. Model Fit
+    use RSE and R<sup>2</sup>
+
+4.  Predictions
+    3 Kinds of uncertainty associated with prediction
+    a. coefficient estimates are the least square plane which is only an estimate for the true population regression plane.  The innacuracy in the coefficient estimates is related to the reducible error.  We can compute a confidence interval in order to determine how close Y will be to f(X)
+    b. in practice assuming a linear model for f(x) isalmost always an approximation of reality, model bias-when we use a linear model,we are in fact estimating the best linear approximation to the true surface, ignoring the real topo for linear approx
+    c. evenif welnewf(x) the response value cannot bepreidictedperfecctly because of the randomerror (&epsilon;), the irreducible error. 
+    how will Y vary from Y- this is prediction intervals which are wider then confidence intervals, because they include the reducible error [f(x) estimate]and the uncertainty how each individual point will differ from the population regression plane (the irreducible error). 
+    confidence interval is used to quantify the average of all points of Y. 
+    Dummy variable are used to replace textr with num in qualitative data (i.e. male,female to 0,1) use only with binary choices or in other words don't use linear regression for categories. 
+    
+Additive and Linear
+    Two of the most important assumptions state that the relationship between p+r are additive and linear. 
+         additive- the effect of changes in a predictor X<sub>j</sub> on the response Y is independent of the value of the other predictors P<sub>i</sub>
+         linear- that the change in the response Y due to one-unit  change in X<sub>j</sub> is contant regardless of the val of X<sub>j</sub> 
+    there are methods that can be used to lessen additiveness and linearity.
+
+### Potential Problems of Linear Regression
+
 
 
 
