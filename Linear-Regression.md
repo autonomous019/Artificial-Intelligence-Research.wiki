@@ -13,5 +13,5 @@ Supervised vs. Unsupervised Learning
 
 * supervised w/ Labels  linear regression (quantitative [val,int,num])
 * unsupervised w/o Labels classification/categorization (qualitative [text,varchar,char])
-one example of Unsupervised learning is clustering (K-Means). Cluster analysis- ascertain on the basis of X{{sub|1}}...X{{sub|n}}, whether the observations fall into relatively distinct groups. 
-
+one example of Unsupervised learning is clustering (K-Means). Cluster analysis- ascertain on the basis of X<sub>1</sub>...X<sub>n</sub>, whether the observations fall into relatively distinct groups. 
+* semi-supervised- some instances have labels others do not.
