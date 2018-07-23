@@ -3,14 +3,14 @@
 This wiki is being developed and maintained as a repository of my notes and research on artificial intelligence.  Here you will find many pages and articles on this subject intended for the software engineer with a basic education level of associates of science in computer programming or software engineering. 
 
 ### Table of Contents
-    **I. Linear Regression**
-    **II. Logistic Regression (Classification)**
-    **III. K-Nearest Neighbor Clustering (Classification)**
-    **IV. Decision Trees**
-    **V. Naive Bayes (Document Classification)**
-    **VI. Support Vector Machines (Classification)**
-    **VII. Deep Learning**
-    **VIII. Deep Reinforcement Learning**
+    I. Linear Regression
+    II. Logistic Regression (Classification)
+    III. K-Nearest Neighbor Clustering (Classification)
+    IV. Decision Trees
+    V. Naive Bayes (Document Classification)
+    VI. Support Vector Machines (Classification)
+    VII. Deep Learning
+    VIII. Deep Reinforcement Learning
 
 
 ### A Timeline of Artificial Intelligence Development 
