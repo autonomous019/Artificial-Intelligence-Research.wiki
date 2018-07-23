@@ -2,6 +2,17 @@
 
 This wiki is being developed and maintained as a repository of my notes and research on artificial intelligence.  Here you will find many pages and articles on this subject intended for the software engineer with a basic education level of associates of science in computer programming or software engineering. 
 
+### Table of Contents
+    **I. Linear Regression**
+    **II. Logistic Regression (Classification)**
+    **III. K-Nearest Neighbor Clustering (Classification)**
+    **IV. Decision Trees**
+    **V. Naive Bayes (Document Classification)**
+    **VI. Support Vector Machines (Classification)**
+    **VII. Deep Learning**
+    **VIII. Deep Reinforcement Learning**
+
+
 ### A Timeline of Artificial Intelligence Development 
 In the Beginning, **19th Century**:  The idea of formal logic can be traced back to the philosophers of ancient Greece, but its mathematical development really began with the work of George Boole (1815–1864), who worked out the details of propositional, or Boolean, logic (Boole, 1847). In 1879, Gottlob Frege (1848–1925) extended Boole’s logic to include objects and relations, creating the firstorder logic that is used today. Alfred Tarski (1902–1983) introduced a theory of reference that shows how to relate the objects in a logic to objects in the real world. (Russell and Norvig, 7-8)
 
