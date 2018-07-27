@@ -85,6 +85,158 @@ BIBLIOGRAPHICAL AND HISTORICAL NOTES Turing (1948, 1950) proposed the reinforcem
 optimal policies in partially observable MDPs are deterministic functions of the belief state rather than the current percept, so we would expect still better results by keeping track of the belief state using the filtering methods of Chapter 15. Unfortunately, belief-state space is high-dimensional and continuous, and effective algorithms have not yet been developed for reinforcement learning with belief states. REWARDSHAPING PSEUDOREWARD HIERARCHICAL REINFORCEMENT LEARNING PARTIAL PROGRAM Real-world environments also exhibit enormous complexity in terms of the number of primitive actions required to achieve significant reward. For example, a robot playing soccer might make a hundred thousand individual leg motions before scoring a goal. One common method, used originally in animal training, is called reward shaping.Thisinvolves supplying the agent with additional rewards, called pseudorewards,for“makingprogress.” For example, in soccer the real reward is for scoring a goal, but pseudorewards might be given for making contact with the ball or for kicking it toward the goal. Such rewards can speed up learning enormously and are simple to provide, but there is a risk that the agent will learn to maximize the pseudorewards rather than the true rewards; for example, standing next to the ball and “vibrating” causes many contacts with the ball. Ng et al. (1999) show that the agent will still learn the optimal policy provided that the pseudoreward F(s,a,s′) satisfies F(s,a,s′)=γΦ(s′) − Φ(s),whereΦ is an arbitrary function of the state. Φ can be constructed to reflect any desirable aspects of the state, such as achievement of subgoals or distance to a goal state. The generation of complex behaviors can also be facilitated by hierarchical reinforcement learning methods, which attempt to solve problems at multiple levels of abstraction— much like the HTN planning methods of Chapter 11. For example, “scoring a goal” can be broken down into “obtain possession,” “dribble towards the goal,” and “shoot;” and each of these can be broken down further into lower-level motor behaviors. The fundamental result in this area is due to Forestier and Varaiya (1978), who proved that lower-level behaviors of arbitrary complexity can be treated just like primitive actions (albeit ones that can take varying amounts of time) from the point of view of the higher-level behavior that invokes them. Current approaches (Parr and Russell, 1998; Dietterich, 2000; Sutton et al.,2000; Andre and Russell, 2002) build on this result to develop methods for supplying an agent with a partial program that constrains the agent’s behavior to have a particular hierarchical structure. The partial-programming language for agent programs extends an ordinary programming language by adding primitives for unspecified choices that must be filled in by learning. Reinforcement learning is then applied to learn the best behavior consistent with the partial program. The combination of function approximation, shaping, and hierarchical reinforcement learning has been shown to solve large-scale problems—for example, policies that execute for 104 steps in state spaces of 10100 states with branching factors of 1030 (Marthi et al.,2005). Onekeyresult(Dietterich,2000)isthatthehierarchicalstructureprovidesa natural additive decomposition of the overall utility function into terms that depend on small subsets of the variables defining the state space. This is somewhat analogous to the representation theorems underlying the conciseness of Bayes nets (Chapter 14). The topic of distributed and multiagent reinforcement learning was not touched upon in the chapter but is of great current interest. In distributed RL, the aim is to devise methods by which multiple, coordinated agents learn to optimize a common utility function. For example, can we devise methods whereby separate subagents for robot navigation and robot obstacle avoidance could cooperatively achieve a combined control system that is globally optimal? Some basic results in this direction have been obtained (Guestrin et al.,2002;Russelland Zimdars, 2003). The basic idea is that each subagent learns its own Q-function from its own stream of rewards. For example, a robot-navigation component can receive rewards for making progress towards the goal, while the obstacle-avoidance component receives negative rewards for every collision. Each global decision maximizes the sum of Q-functions and the whole process converges to globally optimal solutions. Multiagent RL is distinguished from distributed RL by the presence of agents who cannot coordinate their actions (except by explicit communicative acts) and who may not share the same utility function. Thus, multiagent RL deals with sequential game-theoretic problems or Markov games,asdefinedinChapter17.Theconsequentrequirementforrandomized policies is not a significant complication, as we saw on page 848. What does cause problems is the fact that, while an agent is learning to defeat its opponent’s policy, the opponent is changing its policy to defeat the agent. Thus, the environment is nonstationary (see page 568). Littman (1994) noted this difficulty when introducing the first RL algorithms for zero-sum Markov games. Hu and Wellman (2003) present a Q-learning algorithm for general-sum games that converges when the Nash equilibrium is unique; when there are multiple equilibria, the notion of convergence is not so easy to define (Shoham et al.,2004). Sometimes the reward function is not easy to define. Consider the task of driving a car. There are extreme states (such as crashing the car) that clearly should have a large penalty. But beyond that, it is difficult to be precise about the reward function. However, it is easy enough for a human to drive for a while and then tell a robot “do it like that.” The robot then has the task of apprenticeship learning;learningfromanexampleofthetaskdoneright, without explicit rewards. Ng et al. (2004) and Coates et al. (2009) show how this technique works for learning to fly a helicopter; see Figure 25.25 on page 1002 for an example of the acrobatics the resulting policy is capable of. Russell (1998) describes the task of inverse reinforcement learning—figuring out what the reward function must be from an example path through that state space. This is useful as a part of apprenticeship learning, or as a part of doing science—we can understand an animal or robot by working backwards from what it does to what its reward function must be. This chapter has dealt only with atomic states—all the agent knows about a state is the set of available actions and the utilities of the resulting states (or of state-action pairs). But it is also possible to apply reinforcement learning to structured representations rather than atomic ones; this is called relational reinforcement learning (Tadepalli et al.,2004). The survey by Kaelbling et al. (1996) provides a good entry point to the literature. The text by Sutton and Barto (1998), two of the field’s pioneers, focuses on architectures and algorithms, showing how reinforcement learning weaves together the ideas of learning, planning, and acting. The somewhat more technical work by Bertsekas and Tsitsiklis (1996) gives a rigorous grounding in the theory of dynamic programming and stochastic convergence. Reinforcement learning papers are published frequently in Machine Learning,intheJournal of Machine Learning Research,andintheInternationalConferencesonMachineLearningand the Neural Information Processing Systems meetings.
 -----------
 
+Historical Notes Ch. 25 Robotics
+The word robot was popularized by Czech playwright Karel Capek in his 1921 play R.U.R.
+(Rossum’s Universal Robots). The robots, which were grown chemically rather than constructed
+mechanically, end up resenting their masters and decide to take over. It appears
+(Glanc, 1978) it was Capek’s brother, Josef, who first combined the Czech words “robota”
+(obligatory work) and “robotnik” (serf) to yield “robot” in his 1917 short story Opilec.
+The term robotics was first used by Asimov (1950). Robotics (under other names) has
+a much longer history, however. In ancient Greekmythology, a mechanical man named Talos
+was supposedly designed and built by Hephaistos, the Greek god of metallurgy. Wonderful
+automata were built in the 18th century—Jacques Vaucanson’s mechanical duck from 1738
+being one early example—but the complex behaviors they exhibited were entirely fixed in
+advance. Possibly the earliest example of a programmable robot-like device was the Jacquard
+loom (1805), described on page 14.
+The first commercial robot was a robot arm called UNIMATE Unimate, short for universal automation,
+developed by Joseph Engelberger and George Devol. In 1961, the first Unimate robot
+was sold to General Motors, where it was used for manufacturing TV picture tubes. 1961
+was also the year when Devol obtained the first U.S. patent on a robot. Eleven years later, in
+1972, Nissan Corp. was among the first to automate an entire assembly line with robots, developed
+by Kawasaki with robots supplied by Engelberger and Devol’s company Unimation.
+This development initiated a major revolution that took place mostly in Japan and the U.S.,
+PUMA and that is still ongoing. Unimation followed up in 1978 with the development of the PUMA
+robot, short for Programmable Universal Machine for Assembly. The PUMA robot, initially
+developed for General Motors, was the de facto standard for robotic manipulation for the two
+decades that followed. At present, the number of operating robots is estimated at one million
+worldwide, more than half of which are installed in Japan.
+The literature on robotics research can be divided roughly into two parts: mobile robots
+and stationary manipulators. Grey Walter’s “turtle,” built in 1948, could be considered the
+first autonomous mobile robot, although its control system was not programmable. The “Hopkins
+Beast,” built in the early 1960s at Johns Hopkins University, was much more sophisticated;
+it had pattern-recognition hardware and could recognize the cover plate of a standard
+AC power outlet. It was capable of searching for outlets, plugging itself in, and then recharging
+its batteries! Still, the Beast had a limited repertoire of skills. The first general-purpose
+mobile robot was “Shakey,” developed at what was then the Stanford Research Institute (now
+1012 Chapter 25. Robotics
+SRI) in the late 1960s (Fikes and Nilsson, 1971; Nilsson, 1984). Shakey was the first robot
+to integrate perception, planning, and execution, and much subsequent research in AI was
+influenced by this remarkable achievement. Shakey appears on the cover of this book with
+project leader Charlie Rosen (1917–2002). Other influential projects include the Stanford
+Cart and the CMU Rover (Moravec, 1983). Cox and Wilfong (1990) describes classic work
+on autonomous vehicles.
+The field of robotic mapping has evolved from two distinct origins. The first thread
+began with work by Smith and Cheeseman (1986), who applied Kalman filters to the simultaneous
+localization and mapping problem. This algorithm was first implemented by
+Moutarlier and Chatila (1989), and later extended by Leonard and Durrant-Whyte (1992);
+see Dissanayake et al. (2001) for an overview of early Kalman filter variations. The second
+thread began with the development of the occupancy grid representation OCCUPANCY GRID for probabilistic
+mapping, which specifies the probability that each (x, y) location is occupied by an obstacle
+(Moravec and Elfes, 1985). Kuipers and Levitt (1988) were among the first to propose
+topological rather than metric mapping, motivated by models of human spatial cognition. A
+seminal paper by Lu and Milios (1997) recognized the sparseness of the simultaneous localization
+and mapping problem, which gave rise to the development of nonlinear optimization
+techniques by Konolige (2004) and Montemerlo and Thrun (2004), as well as hierarchical
+methods by Bosse et al. (2004). Shatkay and Kaelbling (1997) and Thrun et al. (1998) introduced
+the EM algorithm into the field of robotic mapping for data association. An overview
+of probabilistic mapping methods can be found in (Thrun et al., 2005).
+Early mobile robot localization techniques are surveyed by Borenstein et al. (1996).
+Although Kalman filtering was well known as a localization method in control theory for
+decades, the general probabilistic formulation of the localization problem did not appear
+in the AI literature until much later, through the work of Tom Dean and colleagues (Dean
+et al., 1990, 1990) and of Simmons and Koenig (1995). The latter work introduced the term
+Markov localization. The first real-world application of this technique was byBurgard et al. MARKOV
+LOCALIZATION
+(1999), through a series of robots that were deployed in museums. Monte Carlo localization
+based on particle filters was developed by Fox et al. (1999) and is now widely used.
+The Rao-Blackwellized particle filter combines particle filtering for robot localization with RAOBLACKWELLIZED
+PARTICLE FILTER exact filtering for map building (Murphy and Russell, 2001; Montemerlo et al., 2002).
+HAND–EYE The study of manipulator robots, originally called hand–eye machines, has evolved
+MACHINES
+along quite different lines. The first major effort at creating a hand–eye machine was Heinrich
+Ernst’sMH-1, described in hisMIT Ph.D. thesis (Ernst, 1961). TheMachine Intelligence
+project at Edinburgh also demonstrated an impressive early system for vision-based assembly
+called FREDDY (Michie, 1972). After these pioneering efforts, a great deal of work focused
+on geometric algorithms for deterministic and fully observable motion planning problems.
+The PSPACE-hardness of robot motion planning was shown in a seminal paper by
+Reif (1979). The configuration space representation is due to Lozano-Perez (1983). A series
+PIANO MOVERS of papers by Schwartz and Sharir on what they called piano movers problems (Schwartz
+et al., 1987) was highly influential.
+Recursive cell decomposition for configuration space planning was originated by Brooks
+and Lozano-Perez (1985) and improved significantly by Zhu and Latombe (1991). The earBibliographical
+and Historical Notes 1013
+liest skeletonization algorithms were based on Voronoi diagrams (Rowat, 1979) and visibility
+graphs VISIBILITY GRAPH (Wesley and Lozano-Perez, 1979). Guibas et al. (1992) developed efficient
+techniques for calculating Voronoi diagrams incrementally, and Choset (1996) generalized
+Voronoi diagrams to broader motion-planning problems. John Canny (1988) established the
+first singly exponential algorithm for motion planning. The seminal text by Latombe (1991)
+covers a variety of approaches to motion-planning, as do the texts by Choset et al. (2004) and
+LaValle (2006). Kavraki et al. (1996) developed probabilistic roadmaps, which are currently
+one of the most effective methods. Fine-motion planning with limited sensing was investigated
+by Lozano-Perez et al. (1984) and Canny and Reif (1987). Landmark-based navigation
+(Lazanas and Latombe, 1992) uses many of the same ideas in the mobile robot arena.
+Key work applying POMDP methods (Section 17.4) to motion planning under uncertainty in
+robotics is due to Pineau et al. (2003) and Roy et al. (2005).
+The control of robots as dynamical systems—whether for manipulation or navigation—
+has generated a huge literature that is barely touched on by this chapter. Important works
+include a trilogy on impedance control by Hogan (1985) and a general study of robot dynamics
+by Featherstone (1987). Dean and Wellman (1991) were among the first to try to tie
+together control theory and AI planning systems. Three classic textbooks on the mathematics
+of robot manipulation are due to Paul (1981), Craig (1989), and Yoshikawa (1990). The area
+GRASPING of grasping is also important in robotics—the problem of determining a stable grasp is quite
+difficult (Mason and Salisbury, 1985). Competent grasping requires touch sensing, or haptic
+HAPTIC FEEDBACK feedback, to determine contact forces and detect slip (Fearing and Hollerbach, 1985).
+Potential-field control, which attempts to solve the motion planning and control problems
+simultaneously, was introduced into the robotics literature by Khatib (1986). In mobile
+robotics, this idea was viewed as a practical solution to the collision avoidance problem, and
+VECTOR FIELD was later extended into an algorithm called vector field histograms by Borenstein (1991).
+HISTOGRAMS
+Navigation functions, the robotics version of a control policy for deterministic MDPs, were
+introduced by Koditschek (1987). Reinforcement learning in robotics took off with the seminal
+work by Bagnell and Schneider (2001) and Ng et al. (2004), who developed the paradigm
+in the context of autonomous helicopter control.
+The topic of software architectures for robots engenders much religious debate. The
+good old-fashioned AI candidate—the three-layer architecture—dates back to the design of
+Shakey and is reviewed by Gat (1998). The subsumption architecture is due to Brooks (1986),
+although similar ideas were developed independently by Braitenberg (1984), whose book,
+Vehicles, describes a series of simple robots based on the behavioral approach. The success
+of Brooks’s six-legged walking robot was followed by many other projects. Connell,
+in his Ph.D. thesis (1989), developed a mobile robot capable of retrieving objects that was
+entirely reactive. Extensions of the behavior-based paradigm to multirobot systems can be
+found in (Mataric, 1997) and (Parker, 1996). GRL (Horswill, 2000) and COLBERT (Konolige,
+1997) abstract the ideas of concurrent behavior-based robotics into general robot control
+languages. Arkin (1998) surveys some of the most popular approaches in this field.
+Research on mobile robotics has been stimulated over the last decade by several important
+competitions. The earliest competition, AAAI’s annual mobile robot competition, began
+in 1992. The first competition winner was CARMEL (Congdon et al., 1992). Progress has
+1014 Chapter 25. Robotics
+been steady and impressive: in more recent competitions robots entered the conference complex,
+found their way to the registration desk, registered for the conference, and even gave a
+short talk. The Robocup ROBOCUP competition, launched in 1995 by Kitano and colleagues (1997a),
+aims to “develop a team of fully autonomous humanoid robots that can win against the human
+world champion team in soccer” by 2050. Play occurs in leagues for simulated robots,
+wheeled robots of different sizes, and humanoid robots. In 2009 teams from 43 countries
+participated and the event was broadcast to millions of viewers. Visser and Burkhard (2007)
+track the improvements that have been made in perception, team coordination, and low-level
+skills over the past decade.
+DARPA GRAND The DARPA Grand Challenge, organized by DARPA in 2004 and 2005, required
+CHALLENGE
+autonomous robots to travel more than 100 miles through unrehearsed desert terrain in less
+than 10 hours (Buehler et al., 2006). In the original event in 2004, no robot traveled more
+than 8 miles, leading many to believe the prize would never be claimed. In 2005, Stanford’s
+robot STANLEY won the competition in just under 7 hours of travel (Thrun, 2006). DARPA
+URBAN CHALLENGE then organized the Urban Challenge, a competition in which robots had to navigate 60 miles
+in an urban environment with other traffic. Carnegie Mellon University’s robot BOSS took
+first place and claimed the $2 million prize (Urmson and Whittaker, 2008). Early pioneers in
+the development of robotic cars included Dickmanns and Zapp (1987) and Pomerleau (1993).
+Two early textbooks, by Dudek and Jenkin (2000) and Murphy (2000), cover robotics
+generally. A more recent overview is due to Bekey (2008). An excellent book on robot
+manipulation addresses advanced topics such as compliant motion (Mason, 2001). Robot
+motion planning is covered in Choset et al. (2004) and LaValle (2006). Thrun et al. (2005)
+provide an introduction into probabilistic robotics. The premiere conference for robotics is
+Robotics: Science and Systems Conference, followed by the IEEE International Conference
+on Robotics and Automation. Leading robotics journals include IEEE Robotics and Automation,
+the International Journal of Robotics Research, and Robotics and Autonomous Systems.
 
 -----------------------
 Russell, Stuart J.; Norvig, Peter (2003). Artificial Intelligence: A Modern Approach (2nd ed.). Upper Saddle River, New Jersey: Prentice Hall. ISBN 0-13-790395-2.
