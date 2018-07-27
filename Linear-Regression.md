@@ -96,25 +96,34 @@ Additive and Linear
 
 ### Potential Problems of Linear Regression
 
-    1. Non-linearity of the r-p relationships
-        if the true relationship is far from linear, then virtually all of the conclusions that we draw from the fit are questionable, thus the prediction accuracy can be reduced.
-        Residual plots are a tool to detect non-linearity if the residual plots indicate th a there are non-linear associations in the data, then a simple approach is to use a non-linear transformation of the predictors; logX, sq. rt of X and X<sup>2</sup> in the regression model.
+**1. Non-linearity of the r-p relationships**
+if the true relationship is far from linear, then virtually all of the conclusions that we draw from the fit are questionable, thus the prediction accuracy can be reduced.
 
-    2. Correlation of Error Terms
-        important assumption in linear regression is that error terms &epsilon;<sub>1</sub>,&epsilon;<sub>2</sub>...,&epsilon;<sub>n</sub> are uncorrelated.  If there is correlation then the estimated standard error with underestimate the true standard error.  Often occurs in time series data which is detectable through tracking (sim values for i) in adjacent residuals. 
+Residual plots are a tool to detect non-linearity if the residual plots indicate th a there are non-linear associations in the data, then a simple approach is to use a non-linear transformation of the predictors; logX, sq. rt of X and X<sup>2</sup> in the regression model.
 
-   3. Non-Constant Variance of Error Terms
-       Another important assumption of the linear regression model is that the error terms have a constant variance, The standard errors, confidence intervals, and hypothesis tests associated with the linear model rely upon this assumption.
-       But often they are non-constant
-       Use heteroscedasticity to identify a funnel shape in the residual plot, the magnitude of the residuals increase with the fitted values. Fix: transform the response Y using a concave function logY or sq.rt of Y which reduces heteroscedasticity. 
+**2. Correlation of Error Terms**
 
-    4.Outliers
-        An outlier is a point forwhich y, is far from the val predicted by the model residual plots identify outliers we can plot the studentized residuals- computed by dividing each residual e, by it's estimated standard error.  Possible outliers have a value of >3, if outliers is data recording error, remove it.
+important assumption in linear regression is that error terms &epsilon;<sub>1</sub>,&epsilon;<sub>2</sub>...,&epsilon;<sub>n</sub> are uncorrelated.  If there is correlation then the estimated standard error with underestimate the true standard error.  Often occurs in time series data which is detectable through tracking (sim values for i) in adjacent residuals. 
 
-    5.  High Leverage Points
-        observations with high leverage have an unusual value for predictor x.  They have high impact on the estimated regression line.  Leverage statistics is used to compute an observations leverage.   
+**3. Non-Constant Variance of Error Terms**
 
-    6. Collinearity- 2 or more predictor vars are closely related to each other.  The presence of collinearity can pose problems in the regression context, sinceit can be difficult to seperate out the individual effects of collinear variables on the response.  Collinearity reduces the accuracy of the estimates of the regression coefficients it causesthe standard error for &beta;&#x302; to increase.  The hypothesis test- the probability of correctly detectinga non-zero coefficient- is reduced.
-    Detection: look at correlation matrix of the predictors- a large value means collinearity for multicollinearity assess the variance inflation factor (VIF). As a rule a VIF val > 5 = bad. 
+Another important assumption of the linear regression model is that the error terms have a constant variance, The standard errors, confidence intervals, and hypothesis tests associated with the linear model rely upon this assumption.
+
+But often they are non-constant
+
+Use heteroscedasticity to identify a funnel shape in the residual plot, the magnitude of the residuals increase with the fitted values. Fix: transform the response Y using a concave function logY or sq.rt of Y which reduces heteroscedasticity. 
+
+**4.Outliers**
+
+An outlier is a point forwhich y, is far from the val predicted by the model residual plots identify outliers we can plot the studentized residuals- computed by dividing each residual e, by it's estimated standard error.  Possible outliers have a value of >3, if outliers is data recording error, remove it.
+
+**5. High Leverage Points**
+
+observations with high leverage have an unusual value for predictor x.  They have high impact on the estimated regression line.  Leverage statistics is used to compute an observations leverage.   
+
+**6. Collinearity**
+
+2 or more predictor vars are closely related to each other.  The presence of collinearity can pose problems in the regression context, sinceit can be difficult to seperate out the individual effects of collinear variables on the response.  Collinearity reduces the accuracy of the estimates of the regression coefficients it causesthe standard error for &beta;&#x302; to increase.  The hypothesis test- the probability of correctly detectinga non-zero coefficient- is reduced.
+Detection: look at correlation matrix of the predictors- a large value means collinearity for multicollinearity assess the variance inflation factor (VIF). As a rule a VIF val > 5 = bad. 
 
 
