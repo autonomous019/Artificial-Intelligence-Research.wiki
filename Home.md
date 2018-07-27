@@ -8,16 +8,16 @@ This wiki is being developed and maintained as a repository of my notes and rese
 >A computer program is said to learn from experience E with respect to some class of Tasks T and performance measure P if its performance at Tasks T, as measured by P, improves with experience E.  --Tom Mitchell  
 
 ### Table of Contents
-I. [Linear Regression](https://github.com/autonomous019/Artificial-Intelligence-Research/wiki/Linear-Regression)
-II. Logistic Regression (Classification)
-III. K-Nearest Neighbor Clustering (Classification)
-IV. Decision Trees
-V. Ensemble Methods
-VI. Naive Bayes (Document Classification)
-VII. Support Vector Machines (Classification)
-VIII. Deep Learning
-IX. Deep Reinforcement Learning
-X. Misc: Genetic Algorithms, OpenAI, ROS, NeuroControl for Biological Robots, AI in Mass Surveillance
+* [Linear Regression](https://github.com/autonomous019/Artificial-Intelligence-Research/wiki/Linear-Regression)
+* Logistic Regression (Classification)
+* K-Nearest Neighbor Clustering (Classification)
+* Decision Trees
+* Ensemble Methods
+* Naive Bayes (Topic Classification)
+* Support Vector Machines (Classification)
+* Deep Learning
+* Deep Reinforcement Learning
+* Misc: Genetic Algorithms, OpenAI, ROS, NeuroControl for Biological Robots, AI in Mass Surveillance
 
 
 ### A Timeline of Artificial Intelligence Development 
