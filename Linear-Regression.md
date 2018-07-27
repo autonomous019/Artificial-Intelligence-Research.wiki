@@ -1,4 +1,4 @@
-
+Code Example: [Linear Regression Using Python](https://gist.github.com/autonomous019/6f622d2ed023b604c0a9d525db48ab5d)
 
 ### Definition of Statistical Learning  
 * a set of approaches for estimating f, f is estimated for prediction and inference
