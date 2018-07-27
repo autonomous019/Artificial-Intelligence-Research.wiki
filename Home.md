@@ -8,7 +8,7 @@ This wiki is being developed and maintained as a repository of my notes and rese
 >A computer program is said to learn from experience E with respect to some class of Tasks T and performance measure P if its performance at Tasks T, as measured by P, improves with experience E.  --Tom Mitchell  
 
 ### Table of Contents
-    I. Linear Regression
+    I. <a href="https://github.com/autonomous019/Artificial-Intelligence-Research/wiki/Linear-Regression">Linear Regression</a>
     II. Logistic Regression (Classification)
     III. K-Nearest Neighbor Clustering (Classification)
     IV. Decision Trees
