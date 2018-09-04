@@ -1,6 +1,6 @@
 the Summaries of each chapter of Artificial Intelligence: A Modern Approach 3rd Ed. Norvig and Russell
 
-I. Introduction
+### I. Introduction
 
 This chapter defines AI and establishes the cultural background against which it has developed. Some of the important points are as follows: 
 * Different people approach AI with different goals in mind. Two important questions to ask are: Are you concerned with thinking or behavior? Do you want to model humans or work from an ideal standard?
