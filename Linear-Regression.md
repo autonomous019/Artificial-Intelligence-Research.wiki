@@ -4,6 +4,14 @@ Code Example: [Linear Regression Using Python](https://gist.github.com/autonomou
 * a set of approaches for estimating f, f is estimated for prediction and inference
 * how to estimate f: parametric (paramaterization) vs. non-parametric (featureless)
 
+
+### Models
+A model defines the relationship between features and label.  Two phases of a model's life:
+
+*Training means creating or learning the model. That is, you show the model labeled examples and enable the model to gradually learn the relationships between features and label.
+
+*Inference means applying the trained model to unlabeled examples. That is, you use the trained model to make useful predictions (y'). For example, during inference, you can predict medianHouseValue for new unlabeled examples.
+
 ### Prediction Accuracy and Model Interpretability 
 
 * flexibility vs. restrictiveness
