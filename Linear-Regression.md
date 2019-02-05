@@ -11,11 +11,20 @@ you are making a linear approximation of the distribution on that graph of a dat
 The formulation for such a process is given:
 
 **y = mx + b**
+
  y is the temperature in Celsius—the value we're trying to predict.
  m is the slope of the line.
  x is the number of chirps per minute—the value of our input feature.
  b is the y-intercept.
 
+in machine learning, you'll write the equation for a model slightly differently:
+
+**y'= b + w<sub>1</sub>x<sub>1</sub>**
+
+y' is the predicted label (a desired output).
+b is the bias (the y-intercept), sometimes referred to as .
+w is the weight of feature 1. Weight is the same concept as the "slope"  in the traditional equation of a line.
+x is a feature (a known input).
 
 ### Models
 A model defines the relationship between features and label.  Two phases of a model's life:
@@ -42,7 +51,11 @@ one example of Unsupervised learning is clustering (K-Means). Cluster analysis- 
 Exceptions: least square linear regression is used with quantitative responses, logistic regression is used with qualitative (two-class or binary response: male, female; it estimates class probabilities, it can be thought of as a regression method as well. 
 * whether the predictors are qualitative or quantitative is considered less important
 
-### Measuring Quality of Fit
+### Loss and Measuring Quality of Fit
+Training a model simply means learning (determining) good values for all the weights and the bias from labeled examples. In supervised learning, a machine learning algorithm builds a model by examining many examples and attempting to find a model that minimizes loss; this process is called empirical risk minimization.
+
+*Loss is the penalty for a bad prediction. That is, loss is a number indicating how bad the model's prediction was on a single example. If the model's prediction is perfect, the loss is zero; otherwise, the loss is greater. The goal of training a model is to find a set of weights and biases that have low loss, on average, across all examples
+
 * In order to eval the performance of a statistical learning method on a given data set, we need a measure, we need to quantify the extent to which the predicted response value for a given observation is close to the true response value for that observation. 
 
 Regression Eval Metrics: 
