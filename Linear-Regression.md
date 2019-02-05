@@ -4,6 +4,17 @@ Code Example: [Linear Regression Using Python](https://gist.github.com/autonomou
 * a set of approaches for estimating f, f is estimated for prediction and inference
 * how to estimate f: parametric (paramaterization) vs. non-parametric (featureless)
 
+###Linearity
+![linear approximation of a graph](https://drive.google.com/file/d/1DXEUw4E2ETtLx3dAdhRhvUCU-HEJnbTT/view?usp=sharing | width=400 | height=400)
+
+    When you plot data points on a graph and then draw line indicating their average on that graph you are making a linear approximation of the distribution on that graph of a data points.  The formulation for such a process is given:
+
+**y = mx + b**
+ y is the temperature in Celsius—the value we're trying to predict.
+ m is the slope of the line.
+ x is the number of chirps per minute—the value of our input feature.
+ b is the y-intercept.
+
 
 ### Models
 A model defines the relationship between features and label.  Two phases of a model's life:
