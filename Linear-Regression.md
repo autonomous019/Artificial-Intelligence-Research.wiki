@@ -4,7 +4,7 @@ Code Example: [Linear Regression Using Python](https://gist.github.com/autonomou
 * a set of approaches for estimating f, f is estimated for prediction and inference
 * how to estimate f: parametric (paramaterization) vs. non-parametric (featureless)
 
-![](https://en.wikipedia.org/wiki/Linear_regression#/media/File:Linear_regression.svg)
+![](https://commons.wikimedia.org/wiki/File:Linear_regression.svg#/media/File:Linear_regression.svg)
 
 ###Linearity
 
