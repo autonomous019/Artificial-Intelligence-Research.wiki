@@ -6,7 +6,9 @@ Code Example: [Linear Regression Using Python](https://gist.github.com/autonomou
 
 ###Linearity
 
-    When you plot data points on a graph and then draw line indicating their average on that graph you are making a linear approximation of the distribution on that graph of a data points.  The formulation for such a process is given:
+    When you plot data points on a graph and then draw line indicating their average on that graph 
+you are making a linear approximation of the distribution on that graph of a data points.  
+The formulation for such a process is given:
 
 **y = mx + b**
  y is the temperature in Celsius—the value we're trying to predict.
