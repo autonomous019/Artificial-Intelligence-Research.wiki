@@ -4,9 +4,10 @@ Code Example: [Linear Regression Using Python](https://gist.github.com/autonomou
 * a set of approaches for estimating f, f is estimated for prediction and inference
 * how to estimate f: parametric (paramaterization) vs. non-parametric (featureless)
 
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Linear_regression.svg/220px-Linear_regression.svg.png)
 
-###Linearity
+
+### Linearity
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Linear_regression.svg/220px-Linear_regression.svg.png)
 
  When you plot data points on a graph and then draw line indicating their average on that graph 
 you are making a linear approximation of the distribution on that graph of a data points.  
