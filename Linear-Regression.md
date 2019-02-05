@@ -10,13 +10,14 @@ Code Example: [Linear Regression Using Python](https://gist.github.com/autonomou
 * if interested in inference, restrictivemodels are much more interpretable, linear regression is less interpretable, non-linear methods i.e. SVM with non-linear kernels are even less interpretable. 
 
 ### Supervised vs. Unsupervised Learning 
-
 * supervised w/ Labels  linear regression (quantitative [val,int,num])
+* A label is the thing we're predicting—the y variable in simple linear regression. The label could be the future price of wheat, the kind of animal shown in a picture, the meaning of an audio clip, or just about anything.
 * unsupervised w/o Labels classification/categorization (qualitative [text,varchar,char])
 one example of Unsupervised learning is clustering (K-Means). Cluster analysis- ascertain on the basis of X<sub>1</sub>...X<sub>n</sub>, whether the observations fall into relatively distinct groups. 
 * semi-supervised- some instances have labels others do not.
 
 ### Variables (Features, Parameters, Coefficients)
+* A feature is an input variable—the x variable in simple linear regression. A simple machine learning project might use a single feature, while a more sophisticated machine learning project could use millions of features
 * either quantitative/regression (num) or qualitative/classification (text) 
 Exceptions: least square linear regression is used with quantitative responses, logistic regression is used with qualitative (two-class or binary response: male, female; it estimates class probabilities, it can be thought of as a regression method as well. 
 * whether the predictors are qualitative or quantitative is considered less important
