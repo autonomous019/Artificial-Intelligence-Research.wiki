@@ -141,6 +141,20 @@ was developed by Hart, Nilsson, and Raphael (1968), with some later corrections 
 
 **2000s** Despite these successes, some influential founders of AI, including John McCarthy (2007), Marvin Minsky (2007), Nils Nilsson (1995, 2005) and Patrick Winston (Beal and Winston, 2009), have expressed discontent with the progress of AI. They think that AI should put less emphasis on creating ever-improved versions of applications that are good at a specific task, such as driving a car, playing chess, or recognizing speech. Instead, they believe AI should return to its roots of striving for, in Simon’s words, “machines that think, that learn and that create.” They call the effort human-level AI or HLAI; their first symposium was in 2004 (Minsky et al.,2004).Theeffortwillrequireverylargeknowledgebases;Hendleret al. (1995) discuss where these knowledge bases might come from. ArelatedideaisthesubfieldofArtificial General Intelligence or AGI (Goertzel and Pennachin, 2007), which held its first conference and organized the Journal of Artificial General Intelligence in 2008. AGI looks for a universal algorithm for learning and acting in any environment, and has its roots in the work of Ray Solomonoff (1964), one of the attendees of the original 1956 Dartmouth conference. Guaranteeing that what we create is really Friendly AI is also a concern (Yudkowsky, 2008; Omohundro, 2008), one we will return to in Chapter 26.  (Russell and Norvig, 27)
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 -------------------
 historical notes ch 18
 
