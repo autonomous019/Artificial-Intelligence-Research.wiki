@@ -167,6 +167,13 @@ Additive and Linear
          linear- that the change in the response Y due to one-unit  change in X<sub>j</sub> is contant regardless of the val of X<sub>j</sub> 
     there are methods that can be used to lessen additiveness and linearity.
 
+### A Recipe for a Linear Regression Algorithm
+* Train
+* cross validation
+* etc
+
+
+
 ### Potential Problems of Linear Regression
 
 **1. Non-linearity of the r-p relationships**
