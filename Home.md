@@ -36,17 +36,38 @@ In the Beginning, **19th Century**:  The idea of formal logic can be traced back
 
 **1941-45 Zuse Guidance Systems** Zuse built the S1 and S2 computing machines, which were special purpose devices which computed aerodynamic corrections to the wings of radio-controlled flying bombs. The S2 featured an integrated analog-to-digital converter under program control, making it the first process-controlled computer. These machines contributed to the Henschel Werke Hs 293 and Hs 294 guided missiles developed by the German military between 1941 and 1945, which were the precursors to the modern cruise missile
 
+**1942 Macy Proposal** Warren McCulloch proposes to Macy Foundation executive Frank Fremont-Smith that a series of conferences be convened on the circular causality / teleological mechanism themes presented at the Cerebral Inhibition Meeting. Fremont-Smith, concurs, but says this would have to await the end of the war. 
+
 **1943** The first work that is now generally recognized as AI was done by Warren McCulloch and Walter Pitts (1943). They drew on three sources: knowledge of the basic physiology and function of neurons in the brain; a formal analysis of propositional logic due to Russell and Whitehead; and Turing’s theory of computation. They proposed a model of artificial neurons in which each neuron is characterized as being “on” or “off,” with a switch to “on” occurring in response to stimulation by a sufficient number of neighboring neurons. The state of a neuron wasconceived of as “factually equivalent to a proposition which proposed its adequate stimulus.” They showed, for example, that any computable function could be computed by some network of connected neurons, and that all the logical connectives (and, or, not, etc.) could be implemented by simple net structures. McCulloch and Pitts also suggested that suitably defined networks could learn. Donald Hebb (1949) demonstrated a simple updating rule for modifying the connection strengths between neurons. His rule, now called Hebbian learning,remains an influential model to this day. (Russell and Norvig, 16)
+
+**1943b** Alan Turing pursues his 'child machine' concept - using knowledge of how humans acquire intelligence to design a trainable intelligent machine or computer.
 
 **1944** John von Neumann and Oskar Morgenstern in their book The Theory of Games and Economic Behavior (1944).
 
 **1945 Zuse Plankalkül** While working on his Z4 computer, Zuse realised that programming in machine code was too complicated. He started working on a PhD thesis containing groundbreaking research years ahead of its time, mainly the first high-level programming language, Plankalkül ("Plan Calculus") and, as an elaborate example program, the first real computer chess engine 
 
-**1947** Turing debriefs Zuse, in Gotingen, Germany Arthur POrter, Alan Turing, and Alwin Walther debrief Konrad Zuse, Heinz Billing, Helmut Schreyer on developments in Computer Engineering in Germany during WWII. In 1948 Zuse and Schreyer visits the National Physical Laboratory in London where Turing was working on the 'ACE' computer (automatic computing machine). 
+**1946** John von Neumann formulates concept of a stored 'program', setting the stage for flexible programming of computers. 
+
+**1946b Macy Conferences Convened** The first of ten Macy conferences is held under the initial title "Feedback Mechanisms and Circular Causal Systems in Biological and Social Systems". This series of conferences (actually motivated by excitement from the 1942 Cerebral Inhibition meeting) will become the birthplace of cybernetics as a field. 
+
+**1947** Turing debriefs Zuse**  in Gotingen, Germany Arthur Porter, Alan Turing, and Alwin Walther debrief Konrad Zuse, Heinz Billing, Helmut Schreyer in the form of a symposium on developments in Computer Engineering in Germany during WWII. In 1948 Zuse and Schreyer visits the National Physical Laboratory in London where Turing was working on the 'ACE' computer (automatic computing machine). 
+
+**1947b** W. Ross Ashby's paper "Principles of the self-organizing dynamic system" introduces the term 'self-organizing' into cybernetics parlance.
 
 **1948** The central figure in the creation of what is now called control theory was Norbert Wiener (1894–1964). Wiener was a brilliant mathematician who worked with Bertrand Russell, among others, before developing an interest in biological and mechanical control systems and their connection to cognition. Like Craik (who also used control systems as psychological models), Wiener and his colleagues Arturo Rosenblueth and Julian Bigelow challenged the behaviorist orthodoxy (Rosenblueth et al.,1943). Theyviewedpurposivebehaviorasarising from a regulatory mechanism trying to minimize “error”—the difference between current state and goal state. In the late 1940s, Wiener, along with Warren McCulloch, Walter Pitts, and John von Neumann, organized a series of influential conferences that explored the new mathematical and computational models of cognition. Wiener’s book Cybernetics (1948) became a bestseller and awoke the public to the possibility of artificially intelligent machines. Meanwhile, in Britain, W. Ross Ashby (Ashby, 1940) pioneered similar ideas. Ashby, Alan Turing, Grey Walter, and others formed the Ratio Club for “those who had Wiener’s ideas before Wiener’s book appeared.” Ashby’s Design for a Brain (1948, 1952) elaborated on his idea that intelligence could be created by the use of homeostatic devices containing appropriate feedback loops to achieve stable adaptive behavior. (Russell and Norvig, 15)
+**1948b Shannon Information Theory** Claude Shannon´s "The Mathematical Theory of Communication" showed engineers how to code data so they could check for accuracy in transmission. Defines 'bit' as fundamental information unit. 
+
+**1948c** von Neumann oversees construction of the first stored-program computer at Princeton.
+
+**1948d** Grey Walter creates autonomous machines called Elmer and Elsie that mimic lifelike behavior with very simple circuitry.
+
+**1949 Hebbian Learning** Donald Hebb demonstrates how simple neural elements and operations could explain complex observed psychological phenomena such as learning. 
 
 **1950** Two undergraduate students at Harvard, Marvin Minsky and Dean Edmonds, built the f irst neural network computer in 1950. The SNARC,asitwascalled,used3000vacuum tubes and a surplus automatic pilot mechanism from a B-24 bomber to simulate a network of 40 neurons. Later, at Princeton, Minsky studied universal computation in neural networks. (Russell and Norvig, 16)
+
+**1950b Turing Test** Alan Turing proposes the Turing Test to decide if a computer is exhibiting intelligent behaviour.
+
+**1950c** Sperry Rand builds the first commercially-available data processing machine, the UNIVAC I
 
 **1956** McCarthy convinced Minsky, Claude Shannon, and Nathaniel Rochester to help him bring together U.S. researchers interested in automata theory, neural nets, and the study of intelligence. They organized a two-month workshop at Dartmouth in the summer of 1956. The proposal states:10 We propose that a 2 month, 10 man study of artificial intelligence be carried out during the summer of 1956 at Dartmouth College in Hanover, New Hampshire. The study is to proceed on the basis of the conjecture that every aspect of learning or any other feature of intelligence can in principle be so precisely described that a machine can be made to simulate it. An attempt will be made to find how to make machines use language, form abstractions and concepts, solve kinds of problems now reserved for humans, and improve themselves. We think that a significant advance can be made in one or more of these problems if a carefully selected group of scientists work on it together for a summer. There were 10 attendees in all, including Trenchard More from Princeton, Arthur Samuel from IBM, and Ray Solomonoff and Oliver Selfridge from MIT. Two researchers from Carnegie Tech,11 Allen Newell and Herbert Simon, rather stole the show. Although the others had ideas and in some cases programs for particular applications such as checkers, Newell and Simon already had a reasoning program, the Logic Theorist (LT), about which Simon claimed, “We have invented a computer program capable of thinking non-numerically, and thereby solved the venerable mind–body problem.”12 Soon after the workshop, the program was able to prove most of the theorems in Chapter 2 of Russell and Whitehead’s Principia Mathematica.RussellwasreportedlydelightedwhenSimon showed him that the program had come up with a proof for one theorem that was shorter than the one in Principia.TheeditorsoftheJournal of Symbolic Logic were less impressed; they rejected a paper coauthored by Newell, Simon, and Logic Theorist. (Russell and Norvig, 17-18)
 
@@ -69,7 +90,13 @@ In the Beginning, **19th Century**:  The idea of formal logic can be traced back
 
 **1959 Dijkstra directed graph search (DAGs)-** The two-point shortest-path algorithm of Dijkstra (1959) is the origin of uniform-cost search. These works also introduced the idea of explored and frontier sets (closed and open lists).
 
+**1959b** Stafford Beer publishes Cybernetics and Management, considered the seminal work in management cybernetics.
+
+**1960**  Heinz von Foerster and the University of Illinois host a conference entitled 'Principles of Self-organization' - drawing McCulloch, von Bertalanffy, Pask, Beer, Ashby, and many others. Ross Ashby comes to Illinois to work at the BCL (ca 1960 or 1961)
+
 **1963** In 1963, McCarthy started the AI lab at Stanford. His plan to use logic to build the ultimate Advice Taker was advanced by J. A. Robinson’s discovery in 1965 of the resolution method (a complete theorem-proving algorithm for first-order logic; see Chapter 9). Work at Stanford emphasized general-purpose methods for logical reasoning. Applications of logic included Cordell Green’s question-answering and planning systems (Green, 1969b) and the Shakey robotics project at the Stanford Research Institute (SRI). (Russell and Norvig, 19)
+
+**1964** First major artificial intelligence laboratories established at MIT, Stanford, SRI, and University of Edinburgh
 
 **1966** first launch of British Intelligence satellite. [coincidentally UDA is created in N. Ireland same year]
 
@@ -82,15 +109,21 @@ In the Beginning, **19th Century**:  The idea of formal logic can be traced back
 **1970** The most famous microworld was the blocks world, which consists of a set of solid blocks placed on a tabletop (or more often, a simulation of a tabletop), as shown in Figure 1.4. Atypicaltaskinthisworldistorearrangetheblocksinacertainway,usingarobothand that can pick up one block at a time. The blocks world was home to the vision project of David Huffman (1971), the vision and constraint-propagation work of David Waltz (1975), the learning theory of Patrick Winston (1970), the natural-language-understanding program of Terry Winograd (1972), and the planner of Scott Fahlman (1974). (Russell and Norvig, 20)  
 
 **1971- Bidirectional search ** , which was introduced by Pohl (1971), can also be effective in some cases.
-
-
- **1972- 'A*' Search **
  
-The A∗ algorithm, incorporating the current path cost into heuristic search,
+**1971b Cybersyn** Stafford Beer is commissioned by the Allende government in Chile to integrate a management structure for the national economy, and the CyberSyn project is born.
+
+ **1972- 'A*' Search **  The A∗ algorithm, incorporating the current path cost into heuristic search,
 was developed by Hart, Nilsson, and Raphael (1968), with some later corrections (Hart et al., 1972). Hart developed A* as part of the Shakey Robot project at Stanford Research Institute, which also developed early Planning Systems. Hart later developed the first expert system which was used for resource extraction or mining purposes.  Peter Hart’s early research at SRI, with Dick Duda, led to the world’s first use of context in optical character recognition and to the development of one of the most widely used algorithms in image analysis. Their book, Pattern Classification and Scene Analysis, is the ninth most-cited reference in the field of computer science.  Dechter and Pearl (1985) demonstrated the optimal efficiency of A∗.The original A∗ paper introduced the consistency condition on heuristic functions. The monotone condition was introduced by Pohl (1977) as a simpler replacement, but Pearl (1984) showed that the two were equivalent. Pohl (1977) pioneered the study of the relationship between the error in heuristic functions and the time complexity of A∗. A∗ and other state-space search algorithms are closely related to the branch-and-bound techniques that are widely used in operations research (Lawler and Wood, 1966).
 
+**1972b** Stafford Beer publishes Brain of the Firm: The Managerial Cybernetics of Organization (1972) 
 
 **1973** Failure to come to grips with the “combinatorial explosion” was one of the main criticisms of AI contained in the Lighthill report (Lighthill, 1973), which formed the basis for the decision by the British government to end support for AI research in all but two universities. (Oral tradition paints a somewhat different and more colorful picture, with political ambitions and personal animosities whose description is beside the point.). (Russell and Norvig, 22)
+
+**1974** Science fiction author John Brunner introduces the notion of an individual or small group affecting an entire society by exploiting networked computer systems in his novel _Shockwave Rider_ [suggestive of automated psyops]
+
+**1975** Gordon Pask publishes his massive two-volume work on conversation theory, influential on chatbot development and natural language processing
+
+**1979** Stafford Beer's The Heart of the Enterprise, outlining his Viable System Model (VSM), is published.
 
 **1982** The first successful commercial expert system, R1, began operation at the Digital Equipment Corporation (McDermott, 1982). The program helped configure orders for new computer systems; by 1986, it was saving the company an estimated $40 million a year. By 1988, DEC’s AI group had 40 expert systems deployed, with more on the way. DuPont had 100 in use and 500 in development, saving an estimated $10 million a year. Nearly every major U.S. corporation had its own AI group and was either using or investigating expert systems. (Russell and Norvig, 24)
 
@@ -99,6 +132,8 @@ was developed by Hart, Nilsson, and Raphael (1968), with some later corrections 
 **1988** Judea Pearl’s (1988) Probabilistic Reasoning in Intelligent Systems led to a new acceptance of probability and decision theory in AI, following a resurgence of interest epitomized by Peter Cheeseman’s (1985) article “In Defense of Probability.” The Bayesian network formalism was invented to allow efficient representation of, and rigorous reasoning with, uncertain knowledge. (Russell and Norvig, 24)
 
 **1994** 'Vengeful' computer based tracking system deployed by British in N. Ireland.  Caister a knowledge based system is used to monitor suspected IRA members, associations, movements, etc. Caister is later replaced by the automated AI system, 'Calshot' relied on machine interpretation rather then human interpretation. 
+
+**1994b** Stafford Beer introduces 'team syntegration' in his book Beyond Dispute: The Invention of Team Syntegrity (1994) 
 
 **1998** British Intelligence deploy the AI system 'Mannequin' based on an earlier system 'Effigy' developed for fighting the insurgency in N. Ireland. Later deployed further afield such as in Bosnia.
 
