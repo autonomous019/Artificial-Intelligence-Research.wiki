@@ -32,7 +32,7 @@ x is a feature (a known input).
 
 A linear regression model with two predictor variables can be expressed with the following equation:
 
-Y = B<sub>0 + B<sub>1</sub>*X<sub>1</sub> + B<sub>2</sub>*X<sub>2</sub> + e.
+Y = B<sub>0</sub> + B<sub>1</sub>*X<sub>1</sub> + B<sub>2</sub>*X<sub>2</sub> + e.
 
 The variables in the model are:
 
