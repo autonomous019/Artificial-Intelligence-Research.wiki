@@ -32,9 +32,9 @@ x is a feature (a known input).
 ### Models
 A model defines the relationship between features and label.  Two phases of a model's life:
 
-*Training means creating or learning the model. That is, you show the model labeled examples and enable the model to gradually learn the relationships between features and label.
+* Training means creating or learning the model. That is, you show the model labeled examples and enable the model to gradually learn the relationships between features and label.
 
-*Inference means applying the trained model to unlabeled examples. That is, you use the trained model to make useful predictions (y'). For example, during inference, you can predict medianHouseValue for new unlabeled examples.
+* Inference means applying the trained model to unlabeled examples. That is, you use the trained model to make useful predictions (y'). For example, during inference, you can predict medianHouseValue for new unlabeled examples.
 
 ### Prediction Accuracy and Model Interpretability 
 
@@ -57,7 +57,7 @@ Exceptions: least square linear regression is used with quantitative responses, 
 ### Loss and Measuring Quality of Fit
 Training a model simply means learning (determining) good values for all the weights and the bias from labeled examples. In supervised learning, a machine learning algorithm builds a model by examining many examples and attempting to find a model that minimizes loss; this process is called empirical risk minimization.
 
-*Loss is the penalty for a bad prediction. That is, loss is a number indicating how bad the model's prediction was on a single example. If the model's prediction is perfect, the loss is zero; otherwise, the loss is greater. The goal of training a model is to find a set of weights and biases that have low loss, on average, across all examples
+* Loss is the penalty for a bad prediction. That is, loss is a number indicating how bad the model's prediction was on a single example. If the model's prediction is perfect, the loss is zero; otherwise, the loss is greater. The goal of training a model is to find a set of weights and biases that have low loss, on average, across all examples
 
 * In order to eval the performance of a statistical learning method on a given data set, we need a measure, we need to quantify the extent to which the predicted response value for a given observation is close to the true response value for that observation. 
 
@@ -69,7 +69,7 @@ RMSE- sq.rt. of the MSE
 ### Gradient Descent
 A typical definition of gradient descent is:
 
-Gradient descent is a first-order iterative optimization algorithm for finding the minimum of a function. To find a local minimum of a function using gradient descent, one takes steps proportional to the negative of the gradient (or approximate gradient) of the function at the current point. If, instead, one takes steps proportional to the positive of the gradient, one approaches a local maximum of that function; the procedure is then known as gradient ascent. Wikipedia
+> Gradient descent is a first-order iterative optimization algorithm for finding the minimum of a function. To find a local minimum of a function using gradient descent, one takes steps proportional to the negative of the gradient (or approximate gradient) of the function at the current point. If, instead, one takes steps proportional to the positive of the gradient, one approaches a local maximum of that function; the procedure is then known as gradient ascent. Wikipedia
 
 However, to a mechanic this is still obtuse.  
 
