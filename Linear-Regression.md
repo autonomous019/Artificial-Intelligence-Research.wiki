@@ -45,7 +45,7 @@ The parameters in the model are:
 B<sub>0</sub>, the Y-intercept;
 B<sub>1</sub>, the first regression coefficient; and
 B<sub>2</sub>, the second regression coefficient.
-One example would be a model of the height of a shrub (Y) based on the amount of bacteria in the soil (X<sub>1</sub>) and whether the plant is located in partial or full sun (X<sub>2</sub>).
+One example would be a model of the height of a shrub (Y) based on the amount of bacteria in the soil (X<sub>1</sub>) and whether the plant is located in partial or full sun (X<sub>2</sub>). Y is the dependent variable you are trying to predict, X1, X2 and so on are the independent variables you are using to predict it, b1, b2 and so on are the coefficients or multipliers that describe the size of the effect the independent variables are having on your dependent variable Y
 
 ### Models
 A model defines the relationship between features and label.  Two phases of a model's life:
