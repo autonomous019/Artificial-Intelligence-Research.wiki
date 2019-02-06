@@ -29,6 +29,24 @@ b is the bias (the y-intercept), sometimes referred to as .
 w is the weight of feature 1. Weight is the same concept as the "slope"  in the traditional equation of a line.
 x is a feature (a known input).
 
+
+A linear regression model with two predictor variables can be expressed with the following equation:
+
+Y = B<sub>0 + B<sub>1</sub>*X<sub>1</sub> + B<sub>2</sub>*X<sub>2</sub> + e.
+
+The variables in the model are:
+
+Y, the response variable;
+X<sub>1</sub>, the first predictor variable;
+X<sub>2</sub>, the second predictor variable; and
+e, the residual error, which is an unmeasured variable.
+The parameters in the model are:
+
+B<sub>0</sub>, the Y-intercept;
+B<sub>1</sub>, the first regression coefficient; and
+B<sub>2</sub>, the second regression coefficient.
+One example would be a model of the height of a shrub (Y) based on the amount of bacteria in the soil (X<sub>1</sub>) and whether the plant is located in partial or full sun (X<sub>2</sub>).
+
 ### Models
 A model defines the relationship between features and label.  Two phases of a model's life:
 
