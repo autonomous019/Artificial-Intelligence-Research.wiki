@@ -168,9 +168,19 @@ Additive and Linear
     there are methods that can be used to lessen additiveness and linearity.
 
 ### A Recipe for a Linear Regression Algorithm
-* Train
-* cross validation
-* etc
+
+Code Example: [Linear Regression Using Python](https://gist.github.com/autonomous019/6f622d2ed023b604c0a9d525db48ab5d)
+
+
+* train test split of data
+* create and train the model
+* fit the data
+* evaluate our model, checking coefficients and see how we interpret them
+* check coefficients, relate to each feature in datasset
+* predictions
+* check metrics
+
+
 
 
 
