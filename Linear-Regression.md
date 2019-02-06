@@ -67,8 +67,20 @@ MSE- Mean Squared Error, mean of the squared errors
 RMSE- sq.rt. of the MSE
 
 ### Gradient Descent
+A typical definition of gradient descent is:
+
+Gradient descent is a first-order iterative optimization algorithm for finding the minimum of a function. To find a local minimum of a function using gradient descent, one takes steps proportional to the negative of the gradient (or approximate gradient) of the function at the current point. If, instead, one takes steps proportional to the positive of the gradient, one approaches a local maximum of that function; the procedure is then known as gradient ascent. Wikipedia
+
+However, to a mechanic this is still obtuse.  
 
 ![gradient descent diagram](https://developers.google.com/machine-learning/crash-course/images/GradientDescentNegativeGradient.svg)
+
+The gist of gradient descent is that you want to find the lowest point in the line, the arc of descent/ascent, like the creek bed in the forest: water always finds the lowest point to run along, the local minimum. What you are seeking in dealing with gradient descent is to find a piece of gold in the creek you need to step along the creek, if you step to far you will run right past it if you go to slow, it will take forever.  This stepping through the creek is what is known as the 'learning rate' or 'step size'.  The sweet spot, or goldilocks zone, is the point where there is a low value to loss vs weights.  You are trying to find that spot but not overshoot it.  If the bottom of the arc is large, then your learning rate can be larger, if the gradient of the arc is steep then a small learning rate is needed.  
+
+### Hyperparameters
+
+Hyperparameters are the knobs that programmers tweak in machine learning algorithms. Most machine learning programmers spend a fair amount of time tuning the learning rate. Iterations is another important hyperparameter in linear regression.  
+
 
 ### The Bias-Variance Trade off
 In order to min the expected error, we need to select a statistical learning method that simultaneously achieves low variance and low bias.  
