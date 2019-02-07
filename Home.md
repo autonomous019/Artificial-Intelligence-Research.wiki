@@ -27,6 +27,8 @@ This wiki is being developed and maintained as a repository of my notes and rese
 
 **1925** Vannevar Bush and colleagues develop the first analogue computer, capable of solving differential equations.
 
+**1931- proto-Genetic Algorithm**  Work by Sewall Wright (1931) on the concept of a fitness landscape was an important precursor to the development of genetic algorithms. In the 1950s, several statisticians, including Box (1957) and Friedman (1959), used evolutionary techniques for optimization problems, but it wasn’t until Rechenberg (1965) introduced evolution strategies to solve optimization problems for airfoils that the approach gained popularity. In the 1960s and 1970s, John Holland (1975) championed genetic algorithms, both as a useful tool and as a method to expand our understanding of adaptation, biological or otherwise (Holland, 1995). The ar tificial life movement (Langton, 1995) takes this idea one step further, viewing the products of genetic algorithms as organisms rather than solutions to problems. Work in this field by Hinton and Nowlan (1987) and Ackley and Littman (1991) has done much to clarify the implications of the Baldwin effect. For general background on evolution, we recommend Smith and Szathm´ary (1999), Ridley (2004), and Carroll (2007).
+
 **1936** the Church–Turing thesis, which states that the Turing machine (Turing, 1936) is capable of computing any computable function, is generally accepted as providing a sufficient definition. Turing also showed that there were some functions that no Turing machine can compute. For example, no machine can tell in general whether a given program will return an answer on a given input or run forever. (Russell and Norvig, 8)
 
 **1938 Z1 Computer** Beginning in 1935 he experimented in the construction of computers in his parents' flat on Wrangelstraße 38, moving with them into their new flat on Methfesselstraße 10, the street leading up the Kreuzberg, Berlin.[12] Working in his parents' apartment in 1936, he produced his first attempt, the Z1, a floating point binary mechanical calculator with limited programmability, reading instructions from a perforated 35 mm film.[10] In 1937, Zuse submitted two patents that anticipated a von Neumann architecture. He finished the Z1 in 1938.
@@ -117,6 +119,9 @@ This wiki is being developed and maintained as a repository of my notes and rese
 
 **1964** First major artificial intelligence laboratories established at MIT, Stanford, SRI, and University of Edinburgh
 
+**1965 Belief State Problems** The idea of transforming partially observable problems into belief-state problems originated with Astrom (1965) for the much more complex case of probabilistic uncertainty. Erdmann and Mason (1988) studied the problem of robotic manipulation without sensors, using a continuous form of belief-state search. The belief-state approach was reinvented in the context of sensorless and partially observablesearch problems by Genesereth and Nourbakhsh (1993). Additional work was done on sensorless problems in the logic-based planning community (Goldman and Boddy, 1996; Smith and Weld, 1998). This work has emphasized concise representations for belief states. Bonet and Geffner (2000) introduced the first effective heuristics for belief-state search; these were refined by Bryce et al. (2006). The incremental approach to belief-state search, in which solutions are constructed incrementally for subsets of states
+within each belief state, was studied in the planning literature by Kurien et al. (2002); several new incremental algorithms were introduced for nondeterministic, partially observable problems by Russell and Wolfe (2005).
+
 **1966** first launch of British Intelligence satellite. [coincidentally UDA is created in N. Ireland same year]
 
 **1966b IBM 360** System/360 is a major event in the history of computing. On April 7, IBM announced five models of System/360, spanning a 50-to-1 performance range. At the same press conference, IBM also announced 40 completely new peripherals for the new family. System/360 was aimed at both business and scientific customers and all models could run the same software, largely without modification. IBM’s initial investment of $5 billion was quickly returned as orders for the system climbed to 1,000 per month within two years. At the time IBM released the System/360, the company had just made the transition from discrete transistors to integrated circuits, and its major source of revenue began to move from punched card equipment to electronic computer systems.
@@ -148,6 +153,11 @@ was developed by Hart, Nilsson, and Raphael (1968), with some later corrections 
 
 **1976 Cray Supercomputer** The fastest machine of its day, The Cray-1's speed comes partly from its shape, a "C," which reduces the length of wires and thus the time signals need to travel across them. High packaging density of integrated circuits and a novel Freon cooling system also contributed to its speed. Each Cray-1 took a full year to assemble and test and cost about $10 million. Typical applications included US national defense work, including the design and simulation of nuclear weapons, and weather forecasting.
 
+**1978 Planning and Acting** The unpredictability and partial observability of real environments were recognized
+early on in robotics projects that used planning techniques, including Shakey (Fikes et al.,
+1972) and FREDDY (Michie, 1974). The problems received more attention after the publication
+of McDermott’s (1978a) influential article, Planning and Acting
+
 **1979** Stafford Beer's The Heart of the Enterprise, outlining his Viable System Model (VSM), is published.
 
 **1982** The first successful commercial expert system, R1, began operation at the Digital Equipment Corporation (McDermott, 1982). The program helped configure orders for new computer systems; by 1986, it was saving the company an estimated $40 million a year. By 1988, DEC’s AI group had 40 expert systems deployed, with more on the way. DuPont had 100 in use and 500 in development, saving an estimated $10 million a year. Nearly every major U.S. corporation had its own AI group and was either using or investigating expert systems. (Russell and Norvig, 24)
@@ -159,6 +169,17 @@ was developed by Hart, Nilsson, and Raphael (1968), with some later corrections 
 **1988** Judea Pearl’s (1988) Probabilistic Reasoning in Intelligent Systems led to a new acceptance of probability and decision theory in AI, following a resurgence of interest epitomized by Peter Cheeseman’s (1985) article “In Defense of Probability.” The Bayesian network formalism was invented to allow efficient representation of, and rigorous reasoning with, uncertain knowledge. (Russell and Norvig, 24)
 
 **1990 Intel Touchstone** Reaching 32 gigaflops (32 billion floating point operations per second), Intel’s Touchstone Delta has 512 processors operating independently, arranged in a two-dimensional communications “mesh.” Caltech researchers used this supercomputer prototype for projects such as real-time processing of satellite images, and for simulating molecular models in AIDS research. It would serve as the model for several other significant multi-processor systems that would be among the fastest in the world.
+
+**1992 Genetic Programming** Interest in genetic programming was spurred by John Koza’s work (Koza, 1992, 1994),
+but it goes back at least to early experiments with machine code by Friedberg (1958) and
+with finite-state automata by Fogel et al. (1966). As with genetic algorithms, there is debate
+about the effectiveness of the technique. Koza et al. (1999) describe experiments in the use
+of genetic programming to design circuit devices. The field of genetic programming is closely related to genetic algorithms. The principal difference is that the representations that are mutated and combined are programs rather
+than bit strings. The programs are represented in the form of expression trees; the expressions
+can be in a standard language such as Lisp or can be specially designed to represent circuits,
+robot controllers, and so on. Crossover involves splicing together subtrees rather than substrings.
+This form of mutation guarantees that the offspring are well-formed expressions,
+which would not be the case if programs were manipulated as strings. 
 
 **1994** 'Vengeful' computer based tracking system deployed by British in N. Ireland.  Caister a knowledge based system is used to monitor suspected IRA members, associations, movements, etc. Caister is later replaced by the automated AI system, 'Calshot' relied on machine interpretation rather then human interpretation. 
 
