@@ -21,7 +21,8 @@ This wiki is being developed and maintained as a repository of my notes and rese
 
 
 ### A Timeline of Artificial Intelligence Development 
-In the Beginning, **19th Century**:  The idea of formal logic can be traced back to the philosophers of ancient Greece, but its mathematical development really began with the work of George Boole (1815–1864), who worked out the details of propositional, or Boolean, logic (Boole, 1847). In 1879, Gottlob Frege (1848–1925) extended Boole’s logic to include objects and relations, creating the firstorder logic that is used today. Alfred Tarski (1902–1983) introduced a theory of reference that shows how to relate the objects in a logic to objects in the real world. (Russell and Norvig, 7-8)
+
+**19th Century**:  The idea of formal logic can be traced back to the philosophers of ancient Greece, but its mathematical development really began with the work of George Boole (1815–1864), who worked out the details of propositional, or Boolean, logic (Boole, 1847). In 1879, Gottlob Frege (1848–1925) extended Boole’s logic to include objects and relations, creating the firstorder logic that is used today. Alfred Tarski (1902–1983) introduced a theory of reference that shows how to relate the objects in a logic to objects in the real world. (Russell and Norvig, 7-8)
 
 
 **1925** Vannevar Bush and colleagues develop the first analogue computer, capable of solving differential equations.
