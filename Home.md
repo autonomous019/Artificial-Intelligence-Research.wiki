@@ -16,8 +16,10 @@ This wiki is being developed and maintained as a repository of my notes and rese
 * Naive Bayes (Topic Classification)
 * Support Vector Machines (Classification)
 * Deep Learning
-* Deep Reinforcement Learning
-* Misc: Genetic Algorithms, OpenAI, ROS, NeuroControl for Biological Robots (microdrones), Lethal Autonomous Weapons Systems (LAWS), AI in Mass Surveillance, [AI and Neuroweapons](https://github.com/autonomous019/Artificial-Intelligence-Research/wiki/AI-and-Neuroweapons), Narrative AI, Neuroevolution
+* Deep Reinforcement Learning and OpenAI
+* Genetic Algorithms, Genetic Programming and Neuroevolution
+* Robot Operating System (ROS) 
+* AI and Weaonization: NeuroControl for Biological Robots (microdrones), Lethal Autonomous Weapons Systems (LAWS), AI in Mass Surveillance, [AI and Neuroweapons](https://github.com/autonomous019/Artificial-Intelligence-Research/wiki/AI-and-Neuroweapons), Narrative AI, Neuroevolution
 
 
 ### A Timeline of Artificial Intelligence Development 
