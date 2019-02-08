@@ -222,7 +222,7 @@ One of the seminal articles on game AI was John Laird and Michael van Lent’s a
 
 **2016 AlphaGo** AlphaGo versus Lee Sedol, also known as the Google DeepMind Challenge Match, was a five-game Go match between 18-time world champion Lee Sedol and AlphaGo, a computer Go program developed by Google DeepMind, played in Seoul, South Korea between 9 and 15 March 2016. AlphaGo won all but the fourth game;[1] all games were won by resignation.[2] The match has been compared with the historic chess match between Deep Blue and Garry Kasparov in 1997.
 
-**2019 DeepMind Real Time Strategy AI** Deepmind releases its development environment to run AI in the Real Time Strategy game, Starcraft II. 
+**2019 DeepMind Real Time Strategy AI** Deepmind releases its development environment to run AI in the Real Time Strategy game, Starcraft II. [Starcraft on Deep Mind Blog](https://deepmind.com/blog/alphastar-mastering-real-time-strategy-game-starcraft-ii/) (accessed 2/7/2019)
 
 
 
