@@ -9,7 +9,7 @@ This wiki is being developed and maintained as a repository of my notes and rese
 
 ### Table of Contents
 * [Linear Regression](https://github.com/autonomous019/Artificial-Intelligence-Research/wiki/Linear-Regression)
-* Logistic Regression (Classification)
+* [Logistic Regression](https://github.com/autonomous019/Artificial-Intelligence-Research/wiki/Logistic-Regression) (Classification)
 * K-Nearest Neighbor Clustering (Classification)
 * Decision Trees
 * Ensemble Methods
