@@ -13,7 +13,7 @@ This wiki is being developed and maintained as a repository of my notes and rese
 * Decision Trees
 * Ensemble Methods
 * Deep Learning
-* Deep Reinforcement Learning and OpenAI
+* Deep Reinforcement Learning and OpenAI Gym
 * _Evolutionary Computation_: Genetic Algorithms, Genetic Programming and Neuroevolution
 * _Visual AI:_ Convolutional Neural Networks, Image Recognition and Generative Adversarial Networks
 * _AI and Robotics:_ Robot Operating System (ROS), Drones, Swarming and Hive Minds 
