@@ -13,7 +13,7 @@ This wiki is being developed and maintained as a repository of my notes and rese
 * K-Nearest Neighbor Clustering (Classification)
 * Decision Trees
 * Ensemble Methods
-* Naive Bayes (Topic Classification)
+* [Naive Bayes](https://github.com/autonomous019/Artificial-Intelligence-Research/wiki/Naive-Bayes) (Topic Classification)
 * Support Vector Machines (Classification)
 * Deep Learning
 * Deep Reinforcement Learning and OpenAI
