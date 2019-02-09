@@ -9,12 +9,9 @@ This wiki is being developed and maintained as a repository of my notes and rese
 
 ### Table of Contents
 * [Linear Regression](https://github.com/autonomous019/Artificial-Intelligence-Research/wiki/Linear-Regression)
-* [Logistic Regression](https://github.com/autonomous019/Artificial-Intelligence-Research/wiki/Logistic-Regression) (Classification)
-* K-Nearest Neighbor Clustering (Classification)
+* Classification: [Logistic Regression](https://github.com/autonomous019/Artificial-Intelligence-Research/wiki/Logistic-Regression), K-Nearest Neighbor Clustering,  [Naive Bayes](https://github.com/autonomous019/Artificial-Intelligence-Research/wiki/Naive-Bayes) (Topic Classification), Support Vector Machines (Classification)
 * Decision Trees
 * Ensemble Methods
-* [Naive Bayes](https://github.com/autonomous019/Artificial-Intelligence-Research/wiki/Naive-Bayes) (Topic Classification)
-* Support Vector Machines (Classification)
 * Deep Learning
 * Deep Reinforcement Learning and OpenAI
 * _Evolutionary Computation_: Genetic Algorithms, Genetic Programming and Neuroevolution
