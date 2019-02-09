@@ -9,7 +9,7 @@ This wiki is being developed and maintained as a repository of my notes and rese
 
 ### Table of Contents
 * [Linear Regression](https://github.com/autonomous019/Artificial-Intelligence-Research/wiki/Linear-Regression)
-* _Classification: _[Logistic Regression](https://github.com/autonomous019/Artificial-Intelligence-Research/wiki/Logistic-Regression), K-Nearest Neighbor Clustering,  [Naive Bayes](https://github.com/autonomous019/Artificial-Intelligence-Research/wiki/Naive-Bayes) (Topics), Support Vector Machines
+* _Classification:_ [Logistic Regression](https://github.com/autonomous019/Artificial-Intelligence-Research/wiki/Logistic-Regression), K-Nearest Neighbor Clustering,  [Naive Bayes](https://github.com/autonomous019/Artificial-Intelligence-Research/wiki/Naive-Bayes) (Topics), Support Vector Machines
 * Decision Trees
 * Ensemble Methods
 * Deep Learning
