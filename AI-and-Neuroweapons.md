@@ -51,20 +51,31 @@ While human rights activists and groups have noted:
 >“The Asian Human Rights Commission released a statement on neuroweapons in 2013: The threat is real…[there are] many indications that brain technology for neuroweapons is scientifically possible.  Additionally, some say such technologies have been used systematically against select people in various jurisdictions.”  (Krishnan, 206)
 
 **A Brief Timeline on Neuroweapon Development:**
+
 1919 – First proposal for ‘biological radio’ and remote influencing of one person by another at a distance, Dr. B.B. Kazhinsky working in Russia. During this time the German Military (Reichwehr) has a secret agreement with the Soviets to exchange Military technology, which ends in 1933. 
+
 1925- Cazzamali, working in Italy, proposes similar findings to Kazhinsky
+
 1926- First popularizations of mass mind control in the form of a Soviet science-fiction novel set in Germany called ‘The Ruler of the World’, fictionalized version of Kazhinsky’s research.
+
 1931- E.R. Robles working in Spain also comes to same findings as Cazzamali and Kazhinsky.   
+
 1937- Stalin bans all USSR research on neuroweapons, or at least any overt research. 
+
 1940s- Several researchers claim this technology was mastered by the Nazis in the 1930s and during World War 2, pointing to secret programs in the German Naval Intelligence and SS Ahnenerbe programs. 
+
 1940s-50s- Nazi scientists brought to US as part of ‘Project Paperclip’.  The UK also recruits Nazi scientists for the same purposes.  The CIA begins research under the codename ‘MK-Ultra’ which is a follow on to Project Artichoke which was run in Germany using German scientists for interrogation purposes, using pharmaceuticals to break enemy agents and prisoners: lsd and mescaline.  The Soviets previously used mescaline in interrogation.
+
 1950s- Soviets fearing falling behind the US and UK restart neuroweapon research.  
+
 1950s to present: refinement and further developments of original technology including adding computer control (cybernetics) and Artificial Intelligence to neuroweapon capabilities. 
 
 **How it is done Technically:** 
+
     As stated above the original theory behind ‘remote influencing’ was developed in the 1920’s by Russian scientist Kazhinsky.  How it is done is primarily through electro-magnetic waves, specifically microwaves (Kazhinsky, 79). Other methodologies for this ability include the use of ultrasound, Dr. Robert Duncan notes there at least four different technological ways to deliver such ‘remote influence’.  While both Krishnan and Begich give overviews of the technologies that allow this ‘remote influencing’ to be effective a brief overview is in accord to fully understand neuroweapons. 
 
 **Microwaves**
+
     Usually, the credit to using Microwaves in Remote Influencing operations is awarded to Dr. Alan Frey, known as the Frey Microwave hearing effect, he developed this technology while working for US Naval Intelligence as a research scientist, you will note that many researchers are part of or connected to Naval Intelligence. It is highly likely this ‘breakthrough’ was based on at least Nazi research during World War 2 also possibly as part of the German Naval Intelligence program that we know was studying ‘Remote Viewing’.  The Frey effect allows for a person to hear things with no auditory or ‘heard’ sound.  
 
     Later research also found that this could be accomplished using ‘ultrasound’.  In 1996 Alfred Ackerman created a communication device in the Ultrasonic Frequency Range, Dr. Hall notes: 
@@ -88,6 +99,7 @@ Dr. Begich notes that with photic driving, using visible light, ELF causes nause
 
 
 **Narrative Networks and Natural Language Programing**
+
     Dr. James Giordano, US DOD scientist on neuroweapons, has written extensively on the use of narrative networks in what is known as NEURINT: Neuro-cognitive Intelligence in the sense of espionage.  He notes regarding NEURINT: “Assessment of neuro-psychosocial factors in narratives, individual and group expressions and activities.” He has also lectured on the  Cyber-linked neurocognitive manipulation of which more is written below, see BCI section.  Returning to the notion of Narrative Networks Krishnan and Giordano have both referenced the DARPA sponsored work of Dr. Casebeer, Krishnan relates regarding narrative network utilization:
 
 .> "Analyzing the neurobiological impact of narratives on hormones and neurotransmitters, reward processing, and emotion-cognition interaction." (Krishnan, 134)
@@ -101,7 +113,8 @@ Narratives Networks use a method based on Neuro Linguistic Programming to rewire
 
 >“…the British intelligence service GCHQ commissioned in 2011 a study by behavioural scientist, Mandeep Dhami from then Cambridge University, to improve the art of Internet Trolling.  In the study the following methods are suggested ‘to discredit, promote distrust, dissuade, deter, delay or disrupt’: upload Youtube videos containing ‘persuasive communications’, ‘setting up Facebook groups, forums, blogs and Twitter accounts’, establishing online aliases/personalities’, ‘providing spoof online resources’, sending spoof e-mails and text messages from a fake person or mimicking a real person’, etc.” (Krishnan, 135)
 
-Brain-Computer-Interfaces (BCI)
+**Brain-Computer-Interfaces (BCI)**
+
     As mentioned above the latest trends in neuroweapons is to move control and handling of those on the receiving end of neuroweapon targeting is to use Automation, Cybernetics and Artificial Intelligence.   Russian scientist in the field of neuroweaponry, here referred to by it’s Czech name, psychotronics, N. Anisimov notes:
 
 > “psychotronic weapons can be used to take away part of the information which is stored in a person’s brain and send it to a computer which reworks it to the level needed to control the person” (Begich, loc 583, Ch. 2)
@@ -113,6 +126,7 @@ Brain-Computer-Interfaces (BCI)
 What magnetoelectric nanoparticles do is provide an electro-magnetic layer of both control and neural monitoring available through wireless transfer of data, both output and input.  Adding artificial intelligence to the equation allows the controlling of targets more efficiently and effectively: 
 
 >"Strong AI can lead to fully autonomous weapons systems that can learn and adapt to changing situations and the battlemanagement systems that effectively develop complex battle plans through extensive wargaming and then implement them by taking over many staff functions" (Krishnan, 84)
+
 >"...the danger is that human decision making in war is taken over by intelligent machines because they would be alot faster..." (Krishnan, 84)
 
 One could also use a AI chat bot to provide narratives and manipulation.  While this may sound unreal, it is very much a possibility and is reported by many Targeted Individuals regarding the behaviour of their stalkers who seem in many cases to be ‘roboticized’:
@@ -121,11 +135,11 @@ One could also use a AI chat bot to provide narratives and manipulation.  While 
 
     One recent report on the malicious use of AI summarizes the threat:
 
-Artificial intelligence (AI) and machine learning (ML) are altering the landscape of security risks for citizens, organizations, and states. Malicious use of AI could threaten digital security (e.g. through criminals training machines to hack or socially engineer victims at human or superhuman levels of performance), physical security (e.g. non-state actors weaponizing consumer drones), and political security (e.g. through privacy-eliminating surveillance, profiling, and repression, or through automated and targeted disinformation campaigns). (Brundage et al, 2018, 4)
+>Artificial intelligence (AI) and machine learning (ML) are altering the landscape of security risks for citizens, organizations, and states. Malicious use of AI could threaten digital security (e.g. through criminals training machines to hack or socially engineer victims at human or superhuman levels of performance), physical security (e.g. non-state actors weaponizing consumer drones), and political security (e.g. through privacy-eliminating surveillance, profiling, and repression, or through automated and targeted disinformation campaigns). (Brundage et al, 2018, 4)
 
 
 
-In fact my personal experience has noticed that many people which seem to be stalking, following and otherwise surveilling me have this tendency to stare at their smart phones as though in a hypnotic trance.  This may be due to a computer virus that is known to cyber security specialist as Russian Virus 666 (Krishnan, 133).  Using a hypnotic method based on the 25th frame effect, first written of in the 1920’s in the Soviet Union, as noted by Kazhinsky.  This has also been noted by Krishnan and Begich.  This 25th frame effect inserts hypnotic suggestions into a 25th frame of films and computer screens.  The virus has been found for instance in computing and television programming during the Ukraine conflict most recently. 
+Soviets employed a hypnotic effect through visual stimulation which was later spread in the form of a computer virus.   This computer virus that is known to cyber security specialist as Russian Virus 666 (Krishnan, 133).  Using a hypnotic method based on the 25th frame effect, first written of in the 1920’s in the Soviet Union, as noted by Kazhinsky.  This has also been noted by Krishnan and Begich.  This 25th frame effect inserts hypnotic suggestions into a 25th frame of films and computer screens.  The virus has been found for instance in computing and television programming during the Ukraine conflict most recently. 
     Behaviour modification using computers is nothing new, in fact, such technology as demonstrated publicly by Russian researcher Dr. Smirnov to the CIA, DOD, etc. in the 1990s used a computer screen to show different subliminal messages using the 25th frame effect (Krishnan, 94).  Other systems that are known to be on the public market that employ such abilities are noted as Psi Tech and MRU (Begich, 81-2) while others note that systems such as these are available on the black market.
 
 
@@ -136,15 +150,21 @@ In fact my personal experience has noticed that many people which seem to be sta
 Future of Humanity Institute , OpenAI, Electronic Frontier Foundation, Center for a New American Security University of Cambridge Centre for the Study of Existential Risk University of Oxford 2018
 
 * -Hall, Dr. John, Guinea Pigs: Technologies of Control, Strategic Book Publishing, Houston, TX 2014
+
 * -Giordano,  James (Ph.d),  Neurotechnologies as weapons in national intelligence and defense: An overview http://www.synesisjournal.com/vol2_no2_t1/GiordanoWurzman_2011_2_1.pdf
 2011
+
 *  -Giordano,  James (Ph.d), Brain Science from Bench to Battlefield The Realities – 2017 Lawrence Livermore National Laboratory's Center for Global Security Research (CGSR),  https://www.youtube.com/watch?v=aUtQbriWt64 (accessed 22/10/2018)
+
 * -Kattenburg, D. (1987) ‘Zapping the Movement’,  Peace Magazine,  (June-July) online: http://peacemagazine.org/archive/v03n3p09.htm (accessed 22/10/2018) 
+
 * -Kazhinsky, Bernardo. “Biological Radio Communications (BIOLOGICHESKAYA RADIOSVYAZ)”, Trans. Foreign Technology Command, USAF, Wright Patterson AFB, Dayton, Oh.  1963
 
 * -Kernbach, Serge (Ph.d), Unconventional Research in USSR and Russia: short overview, International Journal of Unconventional Science 2013
+
 * -Krishnan, Armin (Ph.d), Military Neuroscience and the Coming Age of Neurowarfare, Taylor & Francis, 2016 ISBN 131709607X, 9781317096078
 
 * -McCreight, Robert (Ph.d), Devising  Neuroweapons  Looking at Battlespace, Doctrine, and Strategy in Neurotechnology in National Security and Defense
+
 * -Monroe, Angela. "Electronic Harassment-Synthetic Voices in My Mind" KMIR News 6, Dec. 3, 2012. https://youtu.be/r6dk0MCOur8 (accessed Oct 16 2018)
 
