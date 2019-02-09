@@ -19,7 +19,8 @@ This wiki is being developed and maintained as a repository of my notes and rese
 * Deep Reinforcement Learning and OpenAI
 * Genetic Algorithms, Genetic Programming and Neuroevolution
 * Robot Operating System (ROS) 
-* AI and Weaponization: NeuroControl for Biological Robots (microdrones), [Lethal Autonomous Weapons System](https://github.com/autonomous019/Artificial-Intelligence-Research/wiki/Lethal-Autonomous-Weapons-System) (LAWS), AI in Mass Surveillance, [AI and Neuroweapons](https://github.com/autonomous019/Artificial-Intelligence-Research/wiki/AI-and-Neuroweapons), Narrative AI, Neuroevolution
+* _AI in Games_: Real Time Strategy Games, Goal Oriented Action Planning, Non-Player Characters, Navigation Meshes 
+* _AI and Weaponization_: NeuroControl for Biological Robots (microdrones), [Lethal Autonomous Weapons System](https://github.com/autonomous019/Artificial-Intelligence-Research/wiki/Lethal-Autonomous-Weapons-System) (LAWS), AI in Mass Surveillance, [AI and Neuroweapons](https://github.com/autonomous019/Artificial-Intelligence-Research/wiki/AI-and-Neuroweapons), Narrative AI, Neuroevolution
 
 
 ### A Timeline of Artificial Intelligence Development 
