@@ -34,10 +34,12 @@ CIA engineer, Dr. Robert Duncan, who worked on these projects has stated that du
 
 >“Light and sound systems like the Sirius or Proteus devices also allow for the input of a users own recorded voice for the maximum effectiveness when the brain is otherwise being moved into an altered state by FFR (Frequency Following Response [Brain entrainment]).” (Begich, loc 1071, Ch. 2) 
 
+Alarmingly the latest developments in neuroweaponry involves the use of automating the technology through Artificial Intelligence, to this point Krishnan quotes Russian Major-General Vasily Burenok:
 
-    Alarmingly the latest developments in neuroweaponry involves the use of automating the technology through Artificial Intelligence, to this point Krishnan quotes Russian Major-General Vasily Burenok:
  > …armed violence will assume a secondary position in the future as different forms and methods of adversely influencing a state, a society, or an individual will appear.  Such developments include changing the technogenic shell of civilization, making a distinction between living and nonliving things uncertain.  Here the real issue is cyber life, he notes.  New gene combinations will be designed that do not currently exist, while nanobots will alter the characteristics of an organism.  New conflicts will, in Burenok’s opinion, not be so much ‘wars between people as wars of artificial intellects and the equipment and virtual reality created by this kind of intellect.’ (Krishnan, 190-1) 
+
 Krishnan remarks:
+
 > …biotechnology and nanotechnology could be employed for remaking human life and reshaping human civilization as a method of war.  The Russian strategist also seems to believe that military decision-making will be largely delegated to AI, turning warfare in a contest of competing military AI systems.  (Krishnan, 191)
 
 It should be noted that in 1999 there was put forward an initiative in the EU parliament against these technologies:
@@ -48,7 +50,7 @@ While human rights activists and groups have noted:
 
 >“The Asian Human Rights Commission released a statement on neuroweapons in 2013: The threat is real…[there are] many indications that brain technology for neuroweapons is scientifically possible.  Additionally, some say such technologies have been used systematically against select people in various jurisdictions.”  (Krishnan, 206)
 
-A Brief Timeline on Neuroweapon Development:
+**A Brief Timeline on Neuroweapon Development:**
 1919 – First proposal for ‘biological radio’ and remote influencing of one person by another at a distance, Dr. B.B. Kazhinsky working in Russia. During this time the German Military (Reichwehr) has a secret agreement with the Soviets to exchange Military technology, which ends in 1933. 
 1925- Cazzamali, working in Italy, proposes similar findings to Kazhinsky
 1926- First popularizations of mass mind control in the form of a Soviet science-fiction novel set in Germany called ‘The Ruler of the World’, fictionalized version of Kazhinsky’s research.
