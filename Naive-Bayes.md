@@ -1,0 +1,2 @@
+Bayes Theorem: describes the probability of an event, based on prior knowledge of conditions that might be related to the event. One of the many applications of Bayes' theorem is Bayesian inference, a particular approach o statistical inference. When applied, the probabilites involved in Bayes' Theorem may have different probabilistic interpretations. With the Bayesian probability interpretation the theorem expresses how a subjective degree of belief should rationally change to account for availability of related evidence. 
+
