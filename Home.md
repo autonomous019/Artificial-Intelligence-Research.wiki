@@ -21,7 +21,7 @@ This wiki is being developed and maintained as a repository of my notes and rese
 * Robot Operating System (ROS), Drones, Swarming and Hive Minds 
 * _AI in Games_: Real Time Strategy Games, Goal Oriented Action Planning, Non-Player Characters, Navigation Meshes 
 * _AI and Weaponization_: [Lethal Autonomous Weapons System](https://github.com/autonomous019/Artificial-Intelligence-Research/wiki/Lethal-Autonomous-Weapons-System) (LAWS), AI in Mass Surveillance, [AI and Neuroweapons](https://github.com/autonomous019/Artificial-Intelligence-Research/wiki/AI-and-Neuroweapons), Narrative AI, Neuroevolution
-
+* _AI and Cybersecurity_
 
 ### A Timeline of Artificial Intelligence Development 
 
