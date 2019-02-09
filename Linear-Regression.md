@@ -9,6 +9,8 @@ Code Example: [Linear Regression Using Python](https://gist.github.com/autonomou
 ### Linearity
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Linear_regression.svg/220px-Linear_regression.svg.png)
 
+In statistics, linear regression is a linear approach to modelling the relationship between a scalar response and one or more explanatory variables. The case of one explanatory variable is called simple linear regression. For more than one explanatory variable, the process is called multiple linear regression. Wikipedia
+
  When you plot data points on a graph and then draw line indicating their average on that graph 
 you are making a linear approximation of the distribution on that graph of a data points.  
 The formulation for such a process is given:
