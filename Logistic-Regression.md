@@ -9,3 +9,14 @@ Logistic Regression:
 **logistic function** 
 we must use a f() that returns b/w 0,1 for x
 ![logistic function](https://lh6.googleusercontent.com/xTwRBiJ7Oo68ErIX_YNAeECzjg9gh-WDry2PFZFjEh5Eif_ExMFrhtKCP2D3JzlNEXlHUw)
+
+this is what produces the s shaped curve we see in the activation 
+
+*maximum likelihood method used to predict B<sub>0</sub> + B<sub>1</sub> value (0-1) likelihood func: 
+![likelihood function](https://lh4.googleusercontent.com/PdglIKoXiMg8eG-XlGZGYJVnzIgmN9y1vxaxa9dv6FAHIwJI7hyngxKSLrXqKRbH8tDNlr_g_Ypvj9VDHGlmt3ZvxCb1prj1fDBkOEPe8rguewdzmw=w1175)
+
+
+
+
+
+
