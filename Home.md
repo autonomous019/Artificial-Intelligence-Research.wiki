@@ -21,6 +21,36 @@ This wiki is being developed and maintained as a repository of my notes and rese
 * _AI and Weaponization_: [Lethal Autonomous Weapons System](https://github.com/autonomous019/Artificial-Intelligence-Research/wiki/Lethal-Autonomous-Weapons-System) (LAWS), AI in Mass Surveillance, [AI and Neuroweapons](https://github.com/autonomous019/Artificial-Intelligence-Research/wiki/AI-and-Neuroweapons), Narrative AI
 * _AI and Cybersecurity_
 
+
+
+
+<h3>Battlespace of Mind: AI and Neuroweapons (rough drafts)</h3>
+
+<li>Military Intelligence and Neuroweapons: A Historical Background to Directions in Science</li>
+
+<li><a href="https://raw.githubusercontent.com/autonomous019/Artificial-Intelligence-Research/master/Part%202_%20Psyops%20and%20Information%20Operations.pdf">Information Warfare: Information Operations, Psychological Operations, Narrative Networks, Brain-Computer-Interfaces, Neocortical Warfare</a></li>
+
+<li><a href="https://docs.google.com/document/d/1gOcEDHNm4R1U3U4tvQ43kyaudLVqmkOVDCAa2jjGR30">Neuroweapons: 1919-1945 (Soviet Union and Nazi Germany)</a></li>
+
+<li>Neuroweapons: 1945-Present (United States, Soviet Union, UK)</li>
+
+<li><a href="https://raw.githubusercontent.com/autonomous019/Artificial-Intelligence-Research/master/Lessons%20from%20an%20American%20Weapons%20Designer.pdf">AI and Weaponization: Lethal Autonomous Weapons System (LAWS), AI in Mass Surveillance, AI and Neuroweapons, Narrative AI</a></li> [<a href="https://docs.google.com/document/d/1Bh-vkjz47TWVdx9CV2m6TvHokJAvhdlsarffWUMkEoY">Google Doc Version</a>]
+
+<li>Hypnotic Susceptibility and Neuroweapons</li>
+
+<li>Radar in Neurowarfare (United States, Soviet Union, UK)</li>
+  
+<li><a href="https://raw.githubusercontent.com/autonomous019/Artificial-Intelligence-Research/master/Part%205:%20Automated%20Control%20and%20Tracking.pdf">Cybernetics and Automated Control</a></li>
+
+
+<li><a href="https://raw.githubusercontent.com/autonomous019/Artificial-Intelligence-Research/master/Part%205_%20AI%20Overview.docx">AI in Games and Neuroweapons Serious Games: Real Time Strategy Games, Goal Oriented Action Planning, Non-Player Characters, Navigation Meshes, Behavior Trees, Dialogue Systems, Decision Trees</a></li>
+
+
+<li><a href="https://github.com/autonomous019/Artificial-Intelligence-Research/blob/master/Chapter%206%20-%20Physics%20of%20Neuroweapons.odt?raw=true">Physics of Neuroweapons: Gravitational Waves and Remote Sensing</a></li>
+
+<li><a href="https://github.com/autonomous019/Artificial-Intelligence-Research/blob/master/Chapter%208%20-%20Quantum%20Consciousness.odt?raw=true">Quantum Consciousness: Quantum Shift Keying, Objective Reduction of Wave, Microtubules, History of Development in Neuroweapons</a></li>
+
+
 ### A Timeline of Artificial Intelligence Development 
 
 **19th Century**:  The idea of formal logic can be traced back to the philosophers of ancient Greece, but its mathematical development really began with the work of George Boole (1815–1864), who worked out the details of propositional, or Boolean, logic (Boole, 1847). In 1879, Gottlob Frege (1848–1925) extended Boole’s logic to include objects and relations, creating the firstorder logic that is used today. Alfred Tarski (1902–1983) introduced a theory of reference that shows how to relate the objects in a logic to objects in the real world. (Russell and Norvig, 7-8)
